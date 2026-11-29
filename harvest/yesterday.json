@@ -50,6 +50,83 @@
       "score": "1-1",
       "date_time": "Sat 28 Nov \u00b7 01:35 SAST",
       "status": "won"
+    },
+    {
+      "match": "Santa Fe v Atl. Nacional",
+      "market": "Match result - Draw @ 3.20",
+      "score": "1-1",
+      "date_time": "Sat 28 Nov \u00b7 02:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "M\u00e9tlaoui v USBG",
+      "market": "Match result - Draw @ 3.20",
+      "score": "0-3",
+      "date_time": "Sat 28 Nov \u00b7 15:00 SAST",
+      "status": "lost"
+    },
+    {
+      "match": "Tremblay v Red Star",
+      "market": "Match result - Home Win @ 1.30",
+      "score": "0-1",
+      "date_time": "Sat 28 Nov \u00b7 15:00 SAST",
+      "status": "lost"
+    },
+    {
+      "match": "Al-Ettifaq v Al-Hilal",
+      "market": "Over 1.5 @ 1.21",
+      "score": "1-3",
+      "date_time": "Sat 28 Nov \u00b7 16:20 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Hamburger SV v Bayern Munich",
+      "market": "Match result - Away Win @ 1.32",
+      "score": "0-0",
+      "date_time": "Sat 28 Nov \u00b7 16:30 SAST",
+      "status": "lost"
+    },
+    {
+      "match": "Volos FC v Asteras Tripolis",
+      "market": "Under 3.5 @ 1.30",
+      "score": "0-0",
+      "date_time": "Sat 28 Nov \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Baleares v Orihuela",
+      "market": "Match result - Draw @ 3.20",
+      "score": "0-0",
+      "date_time": "Sat 28 Nov \u00b7 19:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "PSV Eindhoven v Go Ahead Eagles",
+      "market": "Match result - Home Win @ 1.30",
+      "score": "4-0",
+      "date_time": "Sat 28 Nov \u00b7 19:45 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Fl\u00e9nu v Habay-la-Neuve",
+      "market": "Under 3.5 @ 1.30",
+      "score": "0-1",
+      "date_time": "Sat 28 Nov \u00b7 21:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Thes v Merelbeke",
+      "market": "Thes Win @ 1.40",
+      "score": "4-1",
+      "date_time": "Sat 28 Nov \u00b7 21:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Paris Saint Germain v Lorient",
+      "market": "Match result - Home Win @ 1.30",
+      "score": "2-0",
+      "date_time": "Sat 28 Nov \u00b7 21:45 SAST",
+      "status": "won"
     }
   ],
   "winners": [
@@ -86,6 +163,62 @@
       "market": "Match result - Draw @ 3.20",
       "score": "1-1",
       "date_time": "Sat 28 Nov \u00b7 01:35 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Santa Fe v Atl. Nacional",
+      "market": "Match result - Draw @ 3.20",
+      "score": "1-1",
+      "date_time": "Sat 28 Nov \u00b7 02:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Al-Ettifaq v Al-Hilal",
+      "market": "Over 1.5 @ 1.21",
+      "score": "1-3",
+      "date_time": "Sat 28 Nov \u00b7 16:20 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Volos FC v Asteras Tripolis",
+      "market": "Under 3.5 @ 1.30",
+      "score": "0-0",
+      "date_time": "Sat 28 Nov \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Baleares v Orihuela",
+      "market": "Match result - Draw @ 3.20",
+      "score": "0-0",
+      "date_time": "Sat 28 Nov \u00b7 19:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "PSV Eindhoven v Go Ahead Eagles",
+      "market": "Match result - Home Win @ 1.30",
+      "score": "4-0",
+      "date_time": "Sat 28 Nov \u00b7 19:45 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Fl\u00e9nu v Habay-la-Neuve",
+      "market": "Under 3.5 @ 1.30",
+      "score": "0-1",
+      "date_time": "Sat 28 Nov \u00b7 21:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Thes v Merelbeke",
+      "market": "Thes Win @ 1.40",
+      "score": "4-1",
+      "date_time": "Sat 28 Nov \u00b7 21:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Paris Saint Germain v Lorient",
+      "market": "Match result - Home Win @ 1.30",
+      "score": "2-0",
+      "date_time": "Sat 28 Nov \u00b7 21:45 SAST",
       "status": "won"
     }
   ]
