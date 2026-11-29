@@ -1,80 +1,24 @@
 {
-  "date": "2026-11-27",
-  "after_url": "/harvest/2026-11-27/results/",
+  "date": "2026-11-28",
+  "after_url": "/harvest/2026-11-28/results/",
   "after": [
     {
-      "match": "Ye\u015filyurt BS v A\u011fr\u0131 1970",
-      "market": "Over 1.5 @ 1.21",
-      "score": "4-3",
-      "date_time": "Fri 27 Nov \u00b7 12:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Beitar Haifa v Tzofi Haifa",
-      "market": "Over 1.5 @ 1.21",
-      "score": "5-1",
-      "date_time": "Fri 27 Nov \u00b7 13:30 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Hapoel Lod v Ir. Beit Dagan",
-      "market": "Over 1.5 @ 1.21",
-      "score": "1-1",
-      "date_time": "Fri 27 Nov \u00b7 13:30 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Hansa Rostock v TSV Havelse",
-      "market": "Match result - Home Win @ 1.30",
-      "score": "2-0",
-      "date_time": "Fri 27 Nov \u00b7 20:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Groningen v Willem II",
-      "market": "Match result - Home Win @ 1.33",
-      "score": "1-1",
-      "date_time": "Fri 27 Nov \u00b7 21:00 SAST",
+      "match": "Pohang Steelers v Gwangju FC",
+      "market": "Match result - Draw @ 3.20",
+      "score": "2-4",
+      "date_time": "Sat 28 Nov \u00b7 09:30 SAST",
       "status": "lost"
     },
     {
-      "match": "Revilla v Velarde",
-      "market": "Revilla Win @ 1.40",
-      "score": "0-2",
-      "date_time": "Fri 27 Nov \u00b7 21:30 SAST",
+      "match": "Central Coast Mariners v Auckland FC",
+      "market": "Match result - Draw @ 3.20",
+      "score": "2-3",
+      "date_time": "Sat 28 Nov \u00b7 10:40 SAST",
       "status": "lost"
     },
     {
-      "match": "Cali v Bucaramanga",
+      "match": "Real Betis v Rayo Vallecano",
       "market": "Match result - Draw @ 3.20",
-      "score": "1-1",
-      "date_time": "Sat 28 Nov \u00b7 01:35 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Santa Fe v Atl. Nacional",
-      "market": "Match result - Draw @ 3.20",
-      "score": "1-1",
-      "date_time": "Sat 28 Nov \u00b7 02:30 SAST",
-      "status": "won"
-    },
-    {
-      "match": "FAS v Platense",
-      "market": "Match result - Draw @ 3.20",
-      "score": "1-0",
-      "date_time": "Sat 28 Nov \u00b7 03:30 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "M\u00e9tlaoui v USBG",
-      "market": "Match result - Draw @ 3.20",
-      "score": "0-3",
-      "date_time": "Sat 28 Nov \u00b7 15:00 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "Tremblay v Red Star",
-      "market": "Match result - Home Win @ 1.30",
       "score": "0-1",
       "date_time": "Sat 28 Nov \u00b7 15:00 SAST",
       "status": "lost"
@@ -87,10 +31,10 @@
       "status": "won"
     },
     {
-      "match": "Hamburger SV v Bayern Munich",
-      "market": "Match result - Away Win @ 1.32",
-      "score": "0-0",
-      "date_time": "Sat 28 Nov \u00b7 16:30 SAST",
+      "match": "Dundee United v St Johnstone",
+      "market": "Match result - Draw @ 3.20",
+      "score": "2-7",
+      "date_time": "Sat 28 Nov \u00b7 17:00 SAST",
       "status": "lost"
     },
     {
@@ -101,85 +45,15 @@
       "status": "won"
     },
     {
-      "match": "Baleares v Orihuela",
+      "match": "Grasshopper Z\u00fcrich v FC Basel",
       "market": "Match result - Draw @ 3.20",
-      "score": "0-0",
+      "score": "2-1",
       "date_time": "Sat 28 Nov \u00b7 19:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "PSV Eindhoven v Go Ahead Eagles",
-      "market": "Match result - Home Win @ 1.30",
-      "score": "4-0",
-      "date_time": "Sat 28 Nov \u00b7 19:45 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Fl\u00e9nu v Habay-la-Neuve",
-      "market": "Under 3.5 @ 1.30",
-      "score": "0-1",
-      "date_time": "Sat 28 Nov \u00b7 21:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Thes v Merelbeke",
-      "market": "Thes Win @ 1.40",
-      "score": "4-1",
-      "date_time": "Sat 28 Nov \u00b7 21:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Paris Saint Germain v Lorient",
-      "market": "Match result - Home Win @ 1.30",
-      "score": "2-0",
-      "date_time": "Sat 28 Nov \u00b7 21:45 SAST",
-      "status": "won"
+      "status": "lost"
     }
   ],
   "winners": [
     {
-      "match": "Ye\u015filyurt BS v A\u011fr\u0131 1970",
-      "market": "Over 1.5 @ 1.21",
-      "score": "4-3",
-      "date_time": "Fri 27 Nov \u00b7 12:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Beitar Haifa v Tzofi Haifa",
-      "market": "Over 1.5 @ 1.21",
-      "score": "5-1",
-      "date_time": "Fri 27 Nov \u00b7 13:30 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Hapoel Lod v Ir. Beit Dagan",
-      "market": "Over 1.5 @ 1.21",
-      "score": "1-1",
-      "date_time": "Fri 27 Nov \u00b7 13:30 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Hansa Rostock v TSV Havelse",
-      "market": "Match result - Home Win @ 1.30",
-      "score": "2-0",
-      "date_time": "Fri 27 Nov \u00b7 20:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Cali v Bucaramanga",
-      "market": "Match result - Draw @ 3.20",
-      "score": "1-1",
-      "date_time": "Sat 28 Nov \u00b7 01:35 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Santa Fe v Atl. Nacional",
-      "market": "Match result - Draw @ 3.20",
-      "score": "1-1",
-      "date_time": "Sat 28 Nov \u00b7 02:30 SAST",
-      "status": "won"
-    },
-    {
       "match": "Al-Ettifaq v Al-Hilal",
       "market": "Over 1.5 @ 1.21",
       "score": "1-3",
@@ -191,41 +65,6 @@
       "market": "Under 3.5 @ 1.30",
       "score": "0-0",
       "date_time": "Sat 28 Nov \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Baleares v Orihuela",
-      "market": "Match result - Draw @ 3.20",
-      "score": "0-0",
-      "date_time": "Sat 28 Nov \u00b7 19:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "PSV Eindhoven v Go Ahead Eagles",
-      "market": "Match result - Home Win @ 1.30",
-      "score": "4-0",
-      "date_time": "Sat 28 Nov \u00b7 19:45 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Fl\u00e9nu v Habay-la-Neuve",
-      "market": "Under 3.5 @ 1.30",
-      "score": "0-1",
-      "date_time": "Sat 28 Nov \u00b7 21:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Thes v Merelbeke",
-      "market": "Thes Win @ 1.40",
-      "score": "4-1",
-      "date_time": "Sat 28 Nov \u00b7 21:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Paris Saint Germain v Lorient",
-      "market": "Match result - Home Win @ 1.30",
-      "score": "2-0",
-      "date_time": "Sat 28 Nov \u00b7 21:45 SAST",
       "status": "won"
     }
   ]
