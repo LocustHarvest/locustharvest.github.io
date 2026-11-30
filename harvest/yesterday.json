@@ -1,70 +1,301 @@
 {
-  "date": "2026-11-28",
-  "after_url": "/harvest/2026-11-28/results/",
+  "date": "2026-11-29",
+  "after_url": "/harvest/2026-11-29/results/",
   "after": [
     {
-      "match": "Pohang Steelers v Gwangju FC",
+      "match": "Am\u00e9rica v Monterrey",
       "market": "Match result - Draw @ 3.20",
-      "score": "2-4",
-      "date_time": "Sat 28 Nov \u00b7 09:30 SAST",
+      "score": "0-2",
+      "date_time": "Sun 29 Nov \u00b7 05:10 SAST",
       "status": "lost"
     },
     {
-      "match": "Central Coast Mariners v Auckland FC",
-      "market": "Match result - Draw @ 3.20",
-      "score": "2-3",
-      "date_time": "Sat 28 Nov \u00b7 10:40 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "Real Betis v Rayo Vallecano",
-      "market": "Match result - Draw @ 3.20",
-      "score": "0-1",
-      "date_time": "Sat 28 Nov \u00b7 15:00 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "Al-Ettifaq v Al-Hilal",
+      "match": "Guadalajara v Atl\u00e9tico Paso",
       "market": "Over 1.5 @ 1.21",
-      "score": "1-3",
-      "date_time": "Sat 28 Nov \u00b7 16:20 SAST",
+      "score": "2-2",
+      "date_time": "Sun 29 Nov \u00b7 12:00 SAST",
       "status": "won"
     },
     {
-      "match": "Dundee United v St Johnstone",
-      "market": "Match result - Draw @ 3.20",
-      "score": "2-7",
-      "date_time": "Sat 28 Nov \u00b7 17:00 SAST",
+      "match": "Marbella v Huelva",
+      "market": "Under 3.5 @ 1.30",
+      "score": "1-1",
+      "date_time": "Sun 29 Nov \u00b7 13:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Pobla v Grama",
+      "market": "Under 3.5 @ 1.30",
+      "score": "1-1",
+      "date_time": "Sun 29 Nov \u00b7 13:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Andratx v Arenal",
+      "market": "Over 1.5 @ 1.21",
+      "score": "5-2",
+      "date_time": "Sun 29 Nov \u00b7 13:15 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Solares v Torina",
+      "market": "Under 3.5 @ 1.30",
+      "score": "2-1",
+      "date_time": "Sun 29 Nov \u00b7 13:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "1. FC Magdeburg v FC Energie Cottbus",
+      "market": "Over 1.5 @ 1.09",
+      "score": "2-1",
+      "date_time": "Sun 29 Nov \u00b7 14:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Eintracht Braunschweig v VfL Wolfsburg",
+      "market": "Over 1.5 @ 1.11",
+      "score": "1-1",
+      "date_time": "Sun 29 Nov \u00b7 14:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Omrane v Monastir",
+      "market": "Under 3.5 @ 1.30",
+      "score": "0-2",
+      "date_time": "Sun 29 Nov \u00b7 15:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Hammam-Lif v Olympique B\u00e9ja",
+      "market": "Under 3.5 @ 1.30",
+      "score": "2-1",
+      "date_time": "Sun 29 Nov \u00b7 15:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Feyenoord v Ajax",
+      "market": "Over 1.5 @ 1.08",
+      "score": "1-1",
+      "date_time": "Sun 29 Nov \u00b7 15:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Fredrikstad FK v Aalesund",
+      "market": "Over 1.5 @ 1.13",
+      "score": "4-3",
+      "date_time": "Sun 29 Nov \u00b7 15:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "SC Freiburg v RB Leipzig",
+      "market": "Over 1.5 @ 1.11",
+      "score": "2-2",
+      "date_time": "Sun 29 Nov \u00b7 16:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "FC Sion v BSC Young Boys",
+      "market": "Over 1.5 @ 1.08",
+      "score": "0-1",
+      "date_time": "Sun 29 Nov \u00b7 17:30 SAST",
       "status": "lost"
     },
     {
-      "match": "Volos FC v Asteras Tripolis",
-      "market": "Under 3.5 @ 1.30",
-      "score": "0-0",
-      "date_time": "Sat 28 Nov \u00b7 17:00 SAST",
+      "match": "FC Thun v FC St Gallen",
+      "market": "Over 1.5 @ 1.09",
+      "score": "2-0",
+      "date_time": "Sun 29 Nov \u00b7 17:30 SAST",
       "status": "won"
     },
     {
-      "match": "Grasshopper Z\u00fcrich v FC Basel",
-      "market": "Match result - Draw @ 3.20",
-      "score": "2-1",
-      "date_time": "Sat 28 Nov \u00b7 19:00 SAST",
+      "match": "Caspe v Tamarite",
+      "market": "Over 1.5 @ 1.21",
+      "score": "2-0",
+      "date_time": "Sun 29 Nov \u00b7 17:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "OFI Crete v Levadiakos",
+      "market": "Under 3.5 @ 1.24",
+      "score": "1-0",
+      "date_time": "Sun 29 Nov \u00b7 17:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "RB Salzburg v LASK",
+      "market": "Over 1.5 @ 1.09",
+      "score": "1-1",
+      "date_time": "Sun 29 Nov \u00b7 18:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Fenerbahce v Erzurum BB",
+      "market": "Over 1.5 @ 1.15",
+      "score": "3-0",
+      "date_time": "Sun 29 Nov \u00b7 18:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "AS Roma v Monza",
+      "market": "Over 1.5 @ 1.06",
+      "score": "4-0",
+      "date_time": "Sun 29 Nov \u00b7 19:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Bala Azul v Bullas",
+      "market": "Over 1.5 @ 1.21",
+      "score": "0-0",
+      "date_time": "Sun 29 Nov \u00b7 19:00 SAST",
+      "status": "lost"
+    },
+    {
+      "match": "Viking FK v V\u00e5lerenga",
+      "market": "Over 1.5 @ 1.04",
+      "score": "7-2",
+      "date_time": "Sun 29 Nov \u00b7 20:15 SAST",
+      "status": "won"
+    },
+    {
+      "match": "NEC Nijmegen v FC Twente Enschede",
+      "market": "Over 1.5 @ 1.09",
+      "score": "0-1",
+      "date_time": "Sun 29 Nov \u00b7 21:00 SAST",
       "status": "lost"
     }
   ],
   "winners": [
     {
-      "match": "Al-Ettifaq v Al-Hilal",
+      "match": "Guadalajara v Atl\u00e9tico Paso",
       "market": "Over 1.5 @ 1.21",
-      "score": "1-3",
-      "date_time": "Sat 28 Nov \u00b7 16:20 SAST",
+      "score": "2-2",
+      "date_time": "Sun 29 Nov \u00b7 12:00 SAST",
       "status": "won"
     },
     {
-      "match": "Volos FC v Asteras Tripolis",
+      "match": "Marbella v Huelva",
       "market": "Under 3.5 @ 1.30",
-      "score": "0-0",
-      "date_time": "Sat 28 Nov \u00b7 17:00 SAST",
+      "score": "1-1",
+      "date_time": "Sun 29 Nov \u00b7 13:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Pobla v Grama",
+      "market": "Under 3.5 @ 1.30",
+      "score": "1-1",
+      "date_time": "Sun 29 Nov \u00b7 13:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Andratx v Arenal",
+      "market": "Over 1.5 @ 1.21",
+      "score": "5-2",
+      "date_time": "Sun 29 Nov \u00b7 13:15 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Solares v Torina",
+      "market": "Under 3.5 @ 1.30",
+      "score": "2-1",
+      "date_time": "Sun 29 Nov \u00b7 13:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "1. FC Magdeburg v FC Energie Cottbus",
+      "market": "Over 1.5 @ 1.09",
+      "score": "2-1",
+      "date_time": "Sun 29 Nov \u00b7 14:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Eintracht Braunschweig v VfL Wolfsburg",
+      "market": "Over 1.5 @ 1.11",
+      "score": "1-1",
+      "date_time": "Sun 29 Nov \u00b7 14:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Omrane v Monastir",
+      "market": "Under 3.5 @ 1.30",
+      "score": "0-2",
+      "date_time": "Sun 29 Nov \u00b7 15:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Hammam-Lif v Olympique B\u00e9ja",
+      "market": "Under 3.5 @ 1.30",
+      "score": "2-1",
+      "date_time": "Sun 29 Nov \u00b7 15:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Feyenoord v Ajax",
+      "market": "Over 1.5 @ 1.08",
+      "score": "1-1",
+      "date_time": "Sun 29 Nov \u00b7 15:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Fredrikstad FK v Aalesund",
+      "market": "Over 1.5 @ 1.13",
+      "score": "4-3",
+      "date_time": "Sun 29 Nov \u00b7 15:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "SC Freiburg v RB Leipzig",
+      "market": "Over 1.5 @ 1.11",
+      "score": "2-2",
+      "date_time": "Sun 29 Nov \u00b7 16:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "FC Thun v FC St Gallen",
+      "market": "Over 1.5 @ 1.09",
+      "score": "2-0",
+      "date_time": "Sun 29 Nov \u00b7 17:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Caspe v Tamarite",
+      "market": "Over 1.5 @ 1.21",
+      "score": "2-0",
+      "date_time": "Sun 29 Nov \u00b7 17:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "OFI Crete v Levadiakos",
+      "market": "Under 3.5 @ 1.24",
+      "score": "1-0",
+      "date_time": "Sun 29 Nov \u00b7 17:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "RB Salzburg v LASK",
+      "market": "Over 1.5 @ 1.09",
+      "score": "1-1",
+      "date_time": "Sun 29 Nov \u00b7 18:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Fenerbahce v Erzurum BB",
+      "market": "Over 1.5 @ 1.15",
+      "score": "3-0",
+      "date_time": "Sun 29 Nov \u00b7 18:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "AS Roma v Monza",
+      "market": "Over 1.5 @ 1.06",
+      "score": "4-0",
+      "date_time": "Sun 29 Nov \u00b7 19:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Viking FK v V\u00e5lerenga",
+      "market": "Over 1.5 @ 1.04",
+      "score": "7-2",
+      "date_time": "Sun 29 Nov \u00b7 20:15 SAST",
       "status": "won"
     }
   ]
