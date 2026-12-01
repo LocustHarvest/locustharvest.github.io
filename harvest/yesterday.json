@@ -162,6 +162,13 @@
       "score": "0-1",
       "date_time": "Sun 29 Nov \u00b7 21:00 SAST",
       "status": "lost"
+    },
+    {
+      "match": "Chindia T. v R\u00e2mnicu V\u00e2lcea",
+      "market": "Over 1.5 @ 1.21",
+      "score": "3-1",
+      "date_time": "Mon 30 Nov \u00b7 17:00 SAST",
+      "status": "won"
     }
   ],
   "winners": [
@@ -296,6 +303,13 @@
       "market": "Over 1.5 @ 1.04",
       "score": "7-2",
       "date_time": "Sun 29 Nov \u00b7 20:15 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Chindia T. v R\u00e2mnicu V\u00e2lcea",
+      "market": "Over 1.5 @ 1.21",
+      "score": "3-1",
+      "date_time": "Mon 30 Nov \u00b7 17:00 SAST",
       "status": "won"
     }
   ]
