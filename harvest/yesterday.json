@@ -3,6 +3,13 @@
   "after_url": "/harvest/2026-12-01/results/",
   "after": [
     {
+      "match": "RC Arba\u00e2 v MC Sa\u00efda",
+      "market": "Away Under 1.5 @ 1.28",
+      "score": "2-0",
+      "date_time": "Tue 1 Dec \u00b7 15:00 SAST",
+      "status": "won"
+    },
+    {
       "match": "VfB Stuttgart v Dynamo Dresden",
       "market": "Match result - Home Win @ 1.23",
       "score": "2-1",
@@ -94,16 +101,16 @@
       "status": "lost"
     },
     {
-      "match": "Bayern Munich v Hertha Berlin",
-      "market": "Over 2.5 @ 1.38",
-      "score": "6-1",
+      "match": "Marine v Bedford Town",
+      "market": "Match result - Home Win @ 1.44",
+      "score": "2-1",
       "date_time": "Tue 1 Dec \u00b7 21:45 SAST",
       "status": "won"
     },
     {
-      "match": "Marine v Bedford Town",
-      "market": "Match result - Home Win @ 1.44",
-      "score": "2-1",
+      "match": "Bayern Munich v Hertha Berlin",
+      "market": "Over 2.5 @ 1.38",
+      "score": "6-1",
       "date_time": "Tue 1 Dec \u00b7 21:45 SAST",
       "status": "won"
     },
@@ -141,16 +148,16 @@
       "score": "1-0",
       "date_time": "Tue 1 Dec \u00b7 22:00 SAST",
       "status": "lost"
-    },
-    {
-      "match": "Bucaramanga v Cali",
-      "market": "Double chance - Away or Draw @ 1.60",
-      "score": "4-1",
-      "date_time": "Wed 2 Dec \u00b7 01:20 SAST",
-      "status": "lost"
     }
   ],
   "winners": [
+    {
+      "match": "RC Arba\u00e2 v MC Sa\u00efda",
+      "market": "Away Under 1.5 @ 1.28",
+      "score": "2-0",
+      "date_time": "Tue 1 Dec \u00b7 15:00 SAST",
+      "status": "won"
+    },
     {
       "match": "VfB Stuttgart v Dynamo Dresden",
       "market": "Match result - Home Win @ 1.23",
@@ -208,16 +215,16 @@
       "status": "won"
     },
     {
-      "match": "Bayern Munich v Hertha Berlin",
-      "market": "Over 2.5 @ 1.38",
-      "score": "6-1",
+      "match": "Marine v Bedford Town",
+      "market": "Match result - Home Win @ 1.44",
+      "score": "2-1",
       "date_time": "Tue 1 Dec \u00b7 21:45 SAST",
       "status": "won"
     },
     {
-      "match": "Marine v Bedford Town",
-      "market": "Match result - Home Win @ 1.44",
-      "score": "2-1",
+      "match": "Bayern Munich v Hertha Berlin",
+      "market": "Over 2.5 @ 1.38",
+      "score": "6-1",
       "date_time": "Tue 1 Dec \u00b7 21:45 SAST",
       "status": "won"
     },
