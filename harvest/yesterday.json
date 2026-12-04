@@ -1,259 +1,217 @@
 {
-  "date": "2026-12-02",
-  "after_url": "/harvest/2026-12-02/results/",
+  "date": "2026-12-03",
+  "after_url": "/harvest/2026-12-03/results/",
   "after": [
     {
-      "match": "Bucaramanga v Cali",
-      "market": "Double chance - Away or Draw @ 1.60",
-      "score": "4-1",
-      "date_time": "Wed 2 Dec \u00b7 01:20 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "Am\u00e9rica v Millonarios",
-      "market": "Double chance - Away or Draw @ 1.60",
-      "score": "0-1",
-      "date_time": "Wed 2 Dec \u00b7 03:30 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Panth\u00e8re v Gazelle",
-      "market": "Match result - Home Win @ 1.44",
-      "score": "3-2",
-      "date_time": "Wed 2 Dec \u00b7 16:30 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Zl\u00edn v V. Plzen",
-      "market": "Double chance - Away or Draw @ 1.11",
-      "score": "3-0",
-      "date_time": "Wed 2 Dec \u00b7 18:00 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "1. FC Kaiserslautern v SC Freiburg",
-      "market": "Double chance - Away or Draw @ 1.16",
-      "score": "1-2",
-      "date_time": "Wed 2 Dec \u00b7 19:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Bayer Leverkusen v RB Leipzig",
-      "market": "Over 2.5 @ 1.38",
-      "score": "4-5",
-      "date_time": "Wed 2 Dec \u00b7 19:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "UE Sant Andreu v SD Eibar",
-      "market": "Over 1.5 @ 1.22",
-      "score": "3-0",
-      "date_time": "Wed 2 Dec \u00b7 20:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Real Sociedad v Real Madrid",
-      "market": "Over 2.5 @ 1.38",
-      "score": "0-4",
-      "date_time": "Wed 2 Dec \u00b7 20:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Cultural Leonesa v CD Castell\u00f3n",
-      "market": "Home Under 1.5 @ 1.31",
-      "score": "0-4",
-      "date_time": "Wed 2 Dec \u00b7 21:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Valle Eg\u00fc\u00e9s v Beti Kozkor",
-      "market": "Match result - Home Win @ 1.44",
-      "score": "0-1",
-      "date_time": "Wed 2 Dec \u00b7 21:15 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "Liverpool v Sunderland",
-      "market": "Match result - Home Win @ 1.44",
-      "score": "2-1",
-      "date_time": "Wed 2 Dec \u00b7 21:30 SAST",
-      "status": "won"
-    },
-    {
-      "match": "VfL Bochum v Augsburg",
-      "market": "Over 1.5 @ 1.13",
-      "score": "1-2",
-      "date_time": "Wed 2 Dec \u00b7 21:45 SAST",
-      "status": "won"
-    },
-    {
-      "match": "St Johnstone v St Mirren",
+      "match": "Bahia v Atletico Mineiro",
       "market": "Double chance - Home or Draw @ 1.23",
-      "score": "1-4",
-      "date_time": "Wed 2 Dec \u00b7 21:45 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "Hearts v Aberdeen",
-      "market": "Over 2.5 @ 1.38",
-      "score": "4-1",
-      "date_time": "Wed 2 Dec \u00b7 21:45 SAST",
+      "score": "2-1",
+      "date_time": "Thu 3 Dec \u00b7 02:30 SAST",
       "status": "won"
     },
     {
-      "match": "Dundee FC v Celtic",
-      "market": "Match result - Away Win @ 1.44",
-      "score": "1-3",
-      "date_time": "Wed 2 Dec \u00b7 21:45 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Rangers v Dundee United",
-      "market": "Over 2.5 @ 1.38",
-      "score": "3-0",
-      "date_time": "Wed 2 Dec \u00b7 21:45 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Rayo Majadahonda v Mallorca",
-      "market": "Double chance - Away or Draw @ 1.16",
-      "score": "1-1",
-      "date_time": "Wed 2 Dec \u00b7 22:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Como v Cremonese",
+      "match": "Flamengo v Chapecoense",
       "market": "Match result - Home Win @ 1.44",
-      "score": "0-2",
-      "date_time": "Wed 2 Dec \u00b7 22:00 SAST",
+      "score": "0-0",
+      "date_time": "Thu 3 Dec \u00b7 02:30 SAST",
       "status": "lost"
     },
     {
-      "match": "Brentford v Arsenal",
-      "market": "Over 1.5 @ 1.22",
-      "score": "1-1",
-      "date_time": "Wed 2 Dec \u00b7 22:15 SAST",
+      "match": "Remo v Corinthians",
+      "market": "Over 1.5 @ 1.31",
+      "score": "0-3",
+      "date_time": "Thu 3 Dec \u00b7 02:30 SAST",
       "status": "won"
     },
     {
-      "match": "Bournemouth v Brighton and Hove Albion",
-      "market": "Over 1.5 @ 1.20",
-      "score": "0-0",
-      "date_time": "Wed 2 Dec \u00b7 22:15 SAST",
+      "match": "Vasco da Gama v Vitoria",
+      "market": "Over 1.5 @ 1.18",
+      "score": "3-0",
+      "date_time": "Thu 3 Dec \u00b7 02:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "St. Louis City SC v Los Angeles FC",
+      "market": "Over 1.5 @ 1.23",
+      "score": "1-0",
+      "date_time": "Thu 3 Dec \u00b7 03:30 SAST",
       "status": "lost"
     },
     {
-      "match": "Barcelona v Atl\u00e9tico Madrid",
+      "match": "Toluca v Cruz Azul",
+      "market": "Over 1.5 @ 1.15",
+      "score": "2-1",
+      "date_time": "Thu 3 Dec \u00b7 04:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Huarte v Izarra",
+      "market": "Over 2.5 @ 1.38",
+      "score": "1-5",
+      "date_time": "Thu 3 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Mutilvera v Pamplona",
+      "market": "Home Over 0.5 @ 1.21",
+      "score": "3-0",
+      "date_time": "Thu 3 Dec \u00b7 17:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Al-Hilal v Diriyah Club",
+      "market": "Match result - Home Win @ 1.44",
+      "score": "3-0",
+      "date_time": "Thu 3 Dec \u00b7 19:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Varbergs BoIS v \u00d6rgryte IS",
+      "market": "Over 1.5 @ 1.21",
+      "score": "1-1",
+      "date_time": "Thu 3 Dec \u00b7 20:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Real \u00c1vila v Getafe",
+      "market": "Under 3.5 @ 1.25",
+      "score": "1-0",
+      "date_time": "Thu 3 Dec \u00b7 20:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Tottenham Hotspur v Fulham",
+      "market": "Away Over 0.5 @ 1.46",
+      "score": "1-1",
+      "date_time": "Thu 3 Dec \u00b7 22:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Juventus v Sassuolo",
       "market": "Over 2.5 @ 1.38",
       "score": "2-1",
-      "date_time": "Wed 2 Dec \u00b7 22:30 SAST",
+      "date_time": "Thu 3 Dec \u00b7 22:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Zaragoza v Burgos CF",
+      "market": "Home Over 0.5 @ 1.26",
+      "score": "5-0",
+      "date_time": "Thu 3 Dec \u00b7 22:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "SD Amorebieta v CA Osasuna",
+      "market": "Match result - Away Win @ 1.38",
+      "score": "0-3",
+      "date_time": "Thu 3 Dec \u00b7 22:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "CD Coria v M\u00e1laga",
+      "market": "Double chance - Away or Draw @ 1.23",
+      "score": "0-2",
+      "date_time": "Thu 3 Dec \u00b7 22:00 SAST",
       "status": "won"
     }
   ],
   "winners": [
     {
-      "match": "Am\u00e9rica v Millonarios",
-      "market": "Double chance - Away or Draw @ 1.60",
-      "score": "0-1",
-      "date_time": "Wed 2 Dec \u00b7 03:30 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Panth\u00e8re v Gazelle",
-      "market": "Match result - Home Win @ 1.44",
-      "score": "3-2",
-      "date_time": "Wed 2 Dec \u00b7 16:30 SAST",
-      "status": "won"
-    },
-    {
-      "match": "1. FC Kaiserslautern v SC Freiburg",
-      "market": "Double chance - Away or Draw @ 1.16",
-      "score": "1-2",
-      "date_time": "Wed 2 Dec \u00b7 19:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Bayer Leverkusen v RB Leipzig",
-      "market": "Over 2.5 @ 1.38",
-      "score": "4-5",
-      "date_time": "Wed 2 Dec \u00b7 19:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "UE Sant Andreu v SD Eibar",
-      "market": "Over 1.5 @ 1.22",
-      "score": "3-0",
-      "date_time": "Wed 2 Dec \u00b7 20:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Real Sociedad v Real Madrid",
-      "market": "Over 2.5 @ 1.38",
-      "score": "0-4",
-      "date_time": "Wed 2 Dec \u00b7 20:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Cultural Leonesa v CD Castell\u00f3n",
-      "market": "Home Under 1.5 @ 1.31",
-      "score": "0-4",
-      "date_time": "Wed 2 Dec \u00b7 21:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Liverpool v Sunderland",
-      "market": "Match result - Home Win @ 1.44",
+      "match": "Bahia v Atletico Mineiro",
+      "market": "Double chance - Home or Draw @ 1.23",
       "score": "2-1",
-      "date_time": "Wed 2 Dec \u00b7 21:30 SAST",
+      "date_time": "Thu 3 Dec \u00b7 02:30 SAST",
       "status": "won"
     },
     {
-      "match": "VfL Bochum v Augsburg",
-      "market": "Over 1.5 @ 1.13",
-      "score": "1-2",
-      "date_time": "Wed 2 Dec \u00b7 21:45 SAST",
+      "match": "Remo v Corinthians",
+      "market": "Over 1.5 @ 1.31",
+      "score": "0-3",
+      "date_time": "Thu 3 Dec \u00b7 02:30 SAST",
       "status": "won"
     },
     {
-      "match": "Hearts v Aberdeen",
-      "market": "Over 2.5 @ 1.38",
-      "score": "4-1",
-      "date_time": "Wed 2 Dec \u00b7 21:45 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Dundee FC v Celtic",
-      "market": "Match result - Away Win @ 1.44",
-      "score": "1-3",
-      "date_time": "Wed 2 Dec \u00b7 21:45 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Rangers v Dundee United",
-      "market": "Over 2.5 @ 1.38",
+      "match": "Vasco da Gama v Vitoria",
+      "market": "Over 1.5 @ 1.18",
       "score": "3-0",
-      "date_time": "Wed 2 Dec \u00b7 21:45 SAST",
+      "date_time": "Thu 3 Dec \u00b7 02:30 SAST",
       "status": "won"
     },
     {
-      "match": "Rayo Majadahonda v Mallorca",
-      "market": "Double chance - Away or Draw @ 1.16",
+      "match": "Toluca v Cruz Azul",
+      "market": "Over 1.5 @ 1.15",
+      "score": "2-1",
+      "date_time": "Thu 3 Dec \u00b7 04:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Huarte v Izarra",
+      "market": "Over 2.5 @ 1.38",
+      "score": "1-5",
+      "date_time": "Thu 3 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Mutilvera v Pamplona",
+      "market": "Home Over 0.5 @ 1.21",
+      "score": "3-0",
+      "date_time": "Thu 3 Dec \u00b7 17:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Al-Hilal v Diriyah Club",
+      "market": "Match result - Home Win @ 1.44",
+      "score": "3-0",
+      "date_time": "Thu 3 Dec \u00b7 19:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Varbergs BoIS v \u00d6rgryte IS",
+      "market": "Over 1.5 @ 1.21",
       "score": "1-1",
-      "date_time": "Wed 2 Dec \u00b7 22:00 SAST",
+      "date_time": "Thu 3 Dec \u00b7 20:00 SAST",
       "status": "won"
     },
     {
-      "match": "Brentford v Arsenal",
-      "market": "Over 1.5 @ 1.22",
+      "match": "Real \u00c1vila v Getafe",
+      "market": "Under 3.5 @ 1.25",
+      "score": "1-0",
+      "date_time": "Thu 3 Dec \u00b7 20:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Tottenham Hotspur v Fulham",
+      "market": "Away Over 0.5 @ 1.46",
       "score": "1-1",
-      "date_time": "Wed 2 Dec \u00b7 22:15 SAST",
+      "date_time": "Thu 3 Dec \u00b7 22:00 SAST",
       "status": "won"
     },
     {
-      "match": "Barcelona v Atl\u00e9tico Madrid",
+      "match": "Juventus v Sassuolo",
       "market": "Over 2.5 @ 1.38",
       "score": "2-1",
-      "date_time": "Wed 2 Dec \u00b7 22:30 SAST",
+      "date_time": "Thu 3 Dec \u00b7 22:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Zaragoza v Burgos CF",
+      "market": "Home Over 0.5 @ 1.26",
+      "score": "5-0",
+      "date_time": "Thu 3 Dec \u00b7 22:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "SD Amorebieta v CA Osasuna",
+      "market": "Match result - Away Win @ 1.38",
+      "score": "0-3",
+      "date_time": "Thu 3 Dec \u00b7 22:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "CD Coria v M\u00e1laga",
+      "market": "Double chance - Away or Draw @ 1.23",
+      "score": "0-2",
+      "date_time": "Thu 3 Dec \u00b7 22:00 SAST",
       "status": "won"
     }
   ]
