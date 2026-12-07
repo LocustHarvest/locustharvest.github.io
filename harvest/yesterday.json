@@ -169,6 +169,20 @@
       "score": "2-0",
       "date_time": "Sun 6 Dec \u00b7 22:00 SAST",
       "status": "won"
+    },
+    {
+      "match": "Cobresal v Colo Colo",
+      "market": "Over 2.5 @ 1.36",
+      "score": "1-0",
+      "date_time": "Sun 6 Dec \u00b7 23:00 SAST",
+      "status": "lost"
+    },
+    {
+      "match": "Universidad de Chile v Union La Calera",
+      "market": "Double chance - Home or Draw @ 1.27",
+      "score": "0-1",
+      "date_time": "Sun 6 Dec \u00b7 23:00 SAST",
+      "status": "lost"
     }
   ],
   "winners": [
