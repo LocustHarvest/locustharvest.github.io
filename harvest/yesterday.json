@@ -1,322 +1,112 @@
 {
-  "date": "2026-12-06",
-  "after_url": "/harvest/2026-12-06/results/",
+  "date": "2026-12-07",
+  "after_url": "/harvest/2026-12-07/results/",
   "after": [
     {
-      "match": "Avellino v S\u00fcdtirol",
-      "market": "Double chance - Home or Draw @ 1.18",
-      "score": "1-1",
-      "date_time": "Sun 6 Dec \u00b7 16:00 SAST",
+      "match": "River Plate v Independiente",
+      "market": "BTTS \u2014 Yes @ 1.44",
+      "score": "6-1",
+      "date_time": "Mon 7 Dec \u00b7 00:00 SAST",
       "status": "won"
     },
     {
-      "match": "Newcastle United v Sunderland",
-      "market": "Double chance - Home or Draw @ 1.16",
-      "score": "0-1",
-      "date_time": "Sun 6 Dec \u00b7 16:00 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "Asteras Tripolis v AE Kifisia FC",
-      "market": "Under 3.5 @ 1.20",
-      "score": "1-4",
-      "date_time": "Sun 6 Dec \u00b7 16:00 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "Belisia Bilzen v Harelbeke",
-      "market": "Match result - Home Win @ 1.44",
-      "score": "7-0",
-      "date_time": "Sun 6 Dec \u00b7 16:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "FC Schalke 04 v Borussia Dortmund",
-      "market": "Match result - Away Win @ 1.62",
-      "score": "0-1",
-      "date_time": "Sun 6 Dec \u00b7 16:30 SAST",
-      "status": "won"
-    },
-    {
-      "match": "AFC Fylde v Luton Town",
-      "market": "Match result - Away Win @ 1.44",
-      "score": "2-4",
-      "date_time": "Sun 6 Dec \u00b7 16:30 SAST",
-      "status": "won"
-    },
-    {
-      "match": "River Ebro v Calahorra",
-      "market": "Match result - Away Win @ 1.13",
+      "match": "Araz v Qarabag",
+      "market": "Match result - Away Win @ 1.30",
       "score": "1-2",
-      "date_time": "Sun 6 Dec \u00b7 17:00 SAST",
+      "date_time": "Mon 7 Dec \u00b7 12:30 SAST",
       "status": "won"
     },
     {
-      "match": "Crewe Alexandra v Plymouth Argyle",
-      "market": "Over 1.5 @ 1.15",
-      "score": "3-2",
-      "date_time": "Sun 6 Dec \u00b7 17:15 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Athletic Bilbao v Real Madrid",
-      "market": "Match result - Away Win @ 1.49",
-      "score": "1-1",
-      "date_time": "Sun 6 Dec \u00b7 17:15 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "Porreres v Binissalem",
-      "market": "Under 3.5 @ 1.21",
-      "score": "2-1",
-      "date_time": "Sun 6 Dec \u00b7 17:30 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Panathinaikos v Aris Thessaloniki",
-      "market": "Match result - Home Win @ 1.30",
-      "score": "2-0",
-      "date_time": "Sun 6 Dec \u00b7 17:30 SAST",
-      "status": "won"
-    },
-    {
-      "match": "KFUM v Fredrikstad FK",
-      "market": "Over 1.5 @ 1.16",
-      "score": "2-1",
-      "date_time": "Sun 6 Dec \u00b7 18:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Tromso v IK Start",
-      "market": "Over 1.5 @ 1.14",
-      "score": "5-0",
-      "date_time": "Sun 6 Dec \u00b7 18:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Trabzonspor v \u00c7orum FK",
-      "market": "Match result - Home Win @ 1.26",
-      "score": "3-0",
-      "date_time": "Sun 6 Dec \u00b7 18:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Juventus v Udinese",
-      "market": "Match result - Home Win @ 1.44",
+      "match": "Ludogorets v Cherno more",
+      "market": "Match result - Home Win @ 1.24",
       "score": "4-0",
-      "date_time": "Sun 6 Dec \u00b7 19:00 SAST",
+      "date_time": "Mon 7 Dec \u00b7 18:00 SAST",
       "status": "won"
     },
     {
-      "match": "PAOK Thessaloniki v Volos FC",
-      "market": "Match result - Home Win @ 1.16",
-      "score": "2-0",
-      "date_time": "Sun 6 Dec \u00b7 19:30 SAST",
+      "match": "Kasimpasa SK v Goztepe",
+      "market": "Over 1.5 @ 1.18",
+      "score": "1-1",
+      "date_time": "Mon 7 Dec \u00b7 19:00 SAST",
       "status": "won"
     },
     {
-      "match": "Lucena v Sevilla II",
-      "market": "Over 1.5 @ 1.25",
-      "score": "1-0",
-      "date_time": "Sun 6 Dec \u00b7 19:30 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "Plymouth Parkway FC v Barnet FC",
-      "market": "Over 1.5 @ 1.11",
-      "score": "0-1",
-      "date_time": "Sun 6 Dec \u00b7 19:30 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "Getafe v Valencia",
-      "market": "Under 3.5 @ 1.15",
-      "score": "0-3",
-      "date_time": "Sun 6 Dec \u00b7 19:30 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Osasuna II v Terrassa",
-      "market": "Under 3.5 @ 1.22",
-      "score": "2-0",
-      "date_time": "Sun 6 Dec \u00b7 19:30 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Gimn\u00e1stica v Compostela",
-      "market": "Under 3.5 @ 1.27",
-      "score": "0-0",
-      "date_time": "Sun 6 Dec \u00b7 20:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Alemannia Aachen v TSV Havelse",
-      "market": "Match result - Home Win @ 1.29",
-      "score": "5-1",
-      "date_time": "Sun 6 Dec \u00b7 20:30 SAST",
-      "status": "won"
-    },
-    {
-      "match": "AC Milan v Parma",
-      "market": "Match result - Home Win @ 1.26",
-      "score": "1-0",
-      "date_time": "Sun 6 Dec \u00b7 21:45 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Girona FC v Real Valladolid CF",
-      "market": "Match result - Home Win @ 1.67",
-      "score": "2-0",
-      "date_time": "Sun 6 Dec \u00b7 22:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Cobresal v Colo Colo",
+      "match": "C\u00f3rdoba v Las Palmas",
       "market": "Over 2.5 @ 1.36",
+      "score": "4-1",
+      "date_time": "Mon 7 Dec \u00b7 19:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Wis\u0142a P\u0142ock v \u015al\u0105sk Wroc\u0142aw",
+      "market": "Over 1.5 @ 1.17",
       "score": "1-0",
-      "date_time": "Sun 6 Dec \u00b7 23:00 SAST",
+      "date_time": "Mon 7 Dec \u00b7 20:00 SAST",
       "status": "lost"
     },
     {
-      "match": "Universidad de Chile v Union La Calera",
-      "market": "Double chance - Home or Draw @ 1.27",
-      "score": "0-1",
-      "date_time": "Sun 6 Dec \u00b7 23:00 SAST",
-      "status": "lost"
+      "match": "Sevilla v M\u00e1laga",
+      "market": "Home or Draw & Over 1.5 @ 1.29",
+      "score": "6-1",
+      "date_time": "Mon 7 Dec \u00b7 22:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Hibernian v Rangers",
+      "market": "Away or Draw & Over 1.5 @ 1.27",
+      "score": "1-2",
+      "date_time": "Mon 7 Dec \u00b7 22:00 SAST",
+      "status": "won"
     }
   ],
   "winners": [
     {
-      "match": "Avellino v S\u00fcdtirol",
-      "market": "Double chance - Home or Draw @ 1.18",
-      "score": "1-1",
-      "date_time": "Sun 6 Dec \u00b7 16:00 SAST",
+      "match": "River Plate v Independiente",
+      "market": "BTTS \u2014 Yes @ 1.44",
+      "score": "6-1",
+      "date_time": "Mon 7 Dec \u00b7 00:00 SAST",
       "status": "won"
     },
     {
-      "match": "Belisia Bilzen v Harelbeke",
-      "market": "Match result - Home Win @ 1.44",
-      "score": "7-0",
-      "date_time": "Sun 6 Dec \u00b7 16:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "FC Schalke 04 v Borussia Dortmund",
-      "market": "Match result - Away Win @ 1.62",
-      "score": "0-1",
-      "date_time": "Sun 6 Dec \u00b7 16:30 SAST",
-      "status": "won"
-    },
-    {
-      "match": "AFC Fylde v Luton Town",
-      "market": "Match result - Away Win @ 1.44",
-      "score": "2-4",
-      "date_time": "Sun 6 Dec \u00b7 16:30 SAST",
-      "status": "won"
-    },
-    {
-      "match": "River Ebro v Calahorra",
-      "market": "Match result - Away Win @ 1.13",
+      "match": "Araz v Qarabag",
+      "market": "Match result - Away Win @ 1.30",
       "score": "1-2",
-      "date_time": "Sun 6 Dec \u00b7 17:00 SAST",
+      "date_time": "Mon 7 Dec \u00b7 12:30 SAST",
       "status": "won"
     },
     {
-      "match": "Crewe Alexandra v Plymouth Argyle",
-      "market": "Over 1.5 @ 1.15",
-      "score": "3-2",
-      "date_time": "Sun 6 Dec \u00b7 17:15 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Porreres v Binissalem",
-      "market": "Under 3.5 @ 1.21",
-      "score": "2-1",
-      "date_time": "Sun 6 Dec \u00b7 17:30 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Panathinaikos v Aris Thessaloniki",
-      "market": "Match result - Home Win @ 1.30",
-      "score": "2-0",
-      "date_time": "Sun 6 Dec \u00b7 17:30 SAST",
-      "status": "won"
-    },
-    {
-      "match": "KFUM v Fredrikstad FK",
-      "market": "Over 1.5 @ 1.16",
-      "score": "2-1",
-      "date_time": "Sun 6 Dec \u00b7 18:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Tromso v IK Start",
-      "market": "Over 1.5 @ 1.14",
-      "score": "5-0",
-      "date_time": "Sun 6 Dec \u00b7 18:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Trabzonspor v \u00c7orum FK",
-      "market": "Match result - Home Win @ 1.26",
-      "score": "3-0",
-      "date_time": "Sun 6 Dec \u00b7 18:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Juventus v Udinese",
-      "market": "Match result - Home Win @ 1.44",
+      "match": "Ludogorets v Cherno more",
+      "market": "Match result - Home Win @ 1.24",
       "score": "4-0",
-      "date_time": "Sun 6 Dec \u00b7 19:00 SAST",
+      "date_time": "Mon 7 Dec \u00b7 18:00 SAST",
       "status": "won"
     },
     {
-      "match": "PAOK Thessaloniki v Volos FC",
-      "market": "Match result - Home Win @ 1.16",
-      "score": "2-0",
-      "date_time": "Sun 6 Dec \u00b7 19:30 SAST",
+      "match": "Kasimpasa SK v Goztepe",
+      "market": "Over 1.5 @ 1.18",
+      "score": "1-1",
+      "date_time": "Mon 7 Dec \u00b7 19:00 SAST",
       "status": "won"
     },
     {
-      "match": "Getafe v Valencia",
-      "market": "Under 3.5 @ 1.15",
-      "score": "0-3",
-      "date_time": "Sun 6 Dec \u00b7 19:30 SAST",
+      "match": "C\u00f3rdoba v Las Palmas",
+      "market": "Over 2.5 @ 1.36",
+      "score": "4-1",
+      "date_time": "Mon 7 Dec \u00b7 19:30 SAST",
       "status": "won"
     },
     {
-      "match": "Osasuna II v Terrassa",
-      "market": "Under 3.5 @ 1.22",
-      "score": "2-0",
-      "date_time": "Sun 6 Dec \u00b7 19:30 SAST",
+      "match": "Sevilla v M\u00e1laga",
+      "market": "Home or Draw & Over 1.5 @ 1.29",
+      "score": "6-1",
+      "date_time": "Mon 7 Dec \u00b7 22:00 SAST",
       "status": "won"
     },
     {
-      "match": "Gimn\u00e1stica v Compostela",
-      "market": "Under 3.5 @ 1.27",
-      "score": "0-0",
-      "date_time": "Sun 6 Dec \u00b7 20:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Alemannia Aachen v TSV Havelse",
-      "market": "Match result - Home Win @ 1.29",
-      "score": "5-1",
-      "date_time": "Sun 6 Dec \u00b7 20:30 SAST",
-      "status": "won"
-    },
-    {
-      "match": "AC Milan v Parma",
-      "market": "Match result - Home Win @ 1.26",
-      "score": "1-0",
-      "date_time": "Sun 6 Dec \u00b7 21:45 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Girona FC v Real Valladolid CF",
-      "market": "Match result - Home Win @ 1.67",
-      "score": "2-0",
-      "date_time": "Sun 6 Dec \u00b7 22:00 SAST",
+      "match": "Hibernian v Rangers",
+      "market": "Away or Draw & Over 1.5 @ 1.27",
+      "score": "1-2",
+      "date_time": "Mon 7 Dec \u00b7 22:00 SAST",
       "status": "won"
     }
   ]
