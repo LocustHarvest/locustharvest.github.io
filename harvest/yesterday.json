@@ -38,6 +38,13 @@
       "status": "won"
     },
     {
+      "match": "KF Shkendija Haracine v Vardar Skopje",
+      "market": "Under 3.5 @ 1.25",
+      "score": "0-2",
+      "date_time": "Mon 7 Dec \u00b7 13:00 SAST",
+      "status": "won"
+    },
+    {
       "match": "Gil Vicente U23 v Leix\u00f5es U23",
       "market": "Over 1.5 @ 1.14",
       "score": "1-1",
@@ -59,6 +66,13 @@
       "status": "won"
     },
     {
+      "match": "Tikvesh v Sileks Kratovo",
+      "market": "Under 3.5 @ 1.24",
+      "score": "0-2",
+      "date_time": "Mon 7 Dec \u00b7 14:00 SAST",
+      "status": "won"
+    },
+    {
       "match": "Bes\u00eblidhja v Bylis",
       "market": "Over 1.5 @ 1.30",
       "score": "0-0",
@@ -69,6 +83,20 @@
       "match": "Kerkennah v Soliman",
       "market": "Under 3.5 @ 1.16",
       "score": "0-2",
+      "date_time": "Mon 7 Dec \u00b7 15:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Sporting Ben Arous v Stade Soussien",
+      "market": "Under 3.5 @ 1.18",
+      "score": "1-0",
+      "date_time": "Mon 7 Dec \u00b7 15:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Em Mahdia v B. Khalled",
+      "market": "Home or Draw & Under 3.5 @ 1.43",
+      "score": "2-1",
       "date_time": "Mon 7 Dec \u00b7 15:00 SAST",
       "status": "won"
     },
@@ -122,6 +150,13 @@
       "status": "won"
     },
     {
+      "match": "Esenler v Pendik",
+      "market": "Home or Draw & Over 1.5 @ 1.32",
+      "score": "1-0",
+      "date_time": "Mon 7 Dec \u00b7 19:00 SAST",
+      "status": "lost"
+    },
+    {
       "match": "Mirand\u00e9s v Extremadura",
       "market": "Over 1.5 @ 1.19",
       "score": "1-1",
@@ -169,6 +204,20 @@
       "score": "1-0",
       "date_time": "Mon 7 Dec \u00b7 20:15 SAST",
       "status": "won"
+    },
+    {
+      "match": "Jong Eindhoven YOUTH v De Graafschap",
+      "market": "Over 2.5 @ 1.26",
+      "score": "3-1",
+      "date_time": "Mon 7 Dec \u00b7 21:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Utrecht YOUTH v Almere",
+      "market": "Double chance - Away or Draw @ 1.20",
+      "score": "3-1",
+      "date_time": "Mon 7 Dec \u00b7 21:00 SAST",
+      "status": "lost"
     },
     {
       "match": "Zaragoza v \u00c1guilas",
@@ -229,6 +278,13 @@
       "status": "won"
     },
     {
+      "match": "KF Shkendija Haracine v Vardar Skopje",
+      "market": "Under 3.5 @ 1.25",
+      "score": "0-2",
+      "date_time": "Mon 7 Dec \u00b7 13:00 SAST",
+      "status": "won"
+    },
+    {
       "match": "Gil Vicente U23 v Leix\u00f5es U23",
       "market": "Over 1.5 @ 1.14",
       "score": "1-1",
@@ -243,9 +299,30 @@
       "status": "won"
     },
     {
+      "match": "Tikvesh v Sileks Kratovo",
+      "market": "Under 3.5 @ 1.24",
+      "score": "0-2",
+      "date_time": "Mon 7 Dec \u00b7 14:00 SAST",
+      "status": "won"
+    },
+    {
       "match": "Kerkennah v Soliman",
       "market": "Under 3.5 @ 1.16",
       "score": "0-2",
+      "date_time": "Mon 7 Dec \u00b7 15:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Sporting Ben Arous v Stade Soussien",
+      "market": "Under 3.5 @ 1.18",
+      "score": "1-0",
+      "date_time": "Mon 7 Dec \u00b7 15:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Em Mahdia v B. Khalled",
+      "market": "Home or Draw & Under 3.5 @ 1.43",
+      "score": "2-1",
       "date_time": "Mon 7 Dec \u00b7 15:00 SAST",
       "status": "won"
     },
@@ -331,6 +408,13 @@
       "market": "Match result - Home Win @ 1.29",
       "score": "1-0",
       "date_time": "Mon 7 Dec \u00b7 20:15 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Jong Eindhoven YOUTH v De Graafschap",
+      "market": "Over 2.5 @ 1.26",
+      "score": "3-1",
+      "date_time": "Mon 7 Dec \u00b7 21:00 SAST",
       "status": "won"
     },
     {
