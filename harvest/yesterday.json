@@ -24,10 +24,94 @@
       "status": "won"
     },
     {
+      "match": "Veres Rivne v Livyi Bereh",
+      "market": "Under 3.5 @ 1.22",
+      "score": "3-2",
+      "date_time": "Mon 7 Dec \u00b7 13:00 SAST",
+      "status": "lost"
+    },
+    {
+      "match": "Da Nang v Viettel",
+      "market": "Under 3.5 @ 1.20",
+      "score": "1-1",
+      "date_time": "Mon 7 Dec \u00b7 13:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Gil Vicente U23 v Leix\u00f5es U23",
+      "market": "Over 1.5 @ 1.14",
+      "score": "1-1",
+      "date_time": "Mon 7 Dec \u00b7 13:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Drita v Dukagjini",
+      "market": "Home or Draw & Over 1.5 @ 1.42",
+      "score": "1-2",
+      "date_time": "Mon 7 Dec \u00b7 14:00 SAST",
+      "status": "lost"
+    },
+    {
+      "match": "Prishtina v Gjilani",
+      "market": "Home or Draw & Over 1.5 @ 1.49",
+      "score": "1-1",
+      "date_time": "Mon 7 Dec \u00b7 14:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Bes\u00eblidhja v Bylis",
+      "market": "Over 1.5 @ 1.30",
+      "score": "0-0",
+      "date_time": "Mon 7 Dec \u00b7 14:30 SAST",
+      "status": "lost"
+    },
+    {
+      "match": "Kerkennah v Soliman",
+      "market": "Under 3.5 @ 1.16",
+      "score": "0-2",
+      "date_time": "Mon 7 Dec \u00b7 15:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Hajer v Al Wehda",
+      "market": "Away or Draw & Over 1.5 @ 1.26",
+      "score": "1-1",
+      "date_time": "Mon 7 Dec \u00b7 16:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Sk\u00ebnderbeu v Teuta",
+      "market": "Under 3.5 @ 1.19",
+      "score": "1-2",
+      "date_time": "Mon 7 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Al Wasl v Al Ittihad",
+      "market": "Over 1.5 @ 1.11",
+      "score": "4-2",
+      "date_time": "Mon 7 Dec \u00b7 18:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Al-Qadsiah v Shamal",
+      "market": "Match result - Home Win @ 1.26",
+      "score": "3-2",
+      "date_time": "Mon 7 Dec \u00b7 18:00 SAST",
+      "status": "won"
+    },
+    {
       "match": "Ludogorets v Cherno more",
       "market": "Match result - Home Win @ 1.24",
       "score": "4-0",
       "date_time": "Mon 7 Dec \u00b7 18:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Rijeka v Lokomotiva",
+      "market": "Over 1.5 @ 1.17",
+      "score": "2-2",
+      "date_time": "Mon 7 Dec \u00b7 19:00 SAST",
       "status": "won"
     },
     {
@@ -38,10 +122,24 @@
       "status": "won"
     },
     {
+      "match": "Mirand\u00e9s v Extremadura",
+      "market": "Over 1.5 @ 1.19",
+      "score": "1-1",
+      "date_time": "Mon 7 Dec \u00b7 19:15 SAST",
+      "status": "won"
+    },
+    {
       "match": "C\u00f3rdoba v Las Palmas",
       "market": "Over 2.5 @ 1.36",
       "score": "4-1",
       "date_time": "Mon 7 Dec \u00b7 19:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "M Netanya v M. Petah Tikva",
+      "market": "Home or Draw & Over 1.5 @ 1.32",
+      "score": "3-1",
+      "date_time": "Mon 7 Dec \u00b7 19:45 SAST",
       "status": "won"
     },
     {
@@ -50,6 +148,41 @@
       "score": "1-0",
       "date_time": "Mon 7 Dec \u00b7 20:00 SAST",
       "status": "lost"
+    },
+    {
+      "match": "Uni\u00e3o Leiria v Chaves",
+      "market": "Double chance - Home or Draw @ 1.21",
+      "score": "2-4",
+      "date_time": "Mon 7 Dec \u00b7 20:00 SAST",
+      "status": "lost"
+    },
+    {
+      "match": "Anorthosis v AEK Larnaca",
+      "market": "Over 1.5 @ 1.29",
+      "score": "2-3",
+      "date_time": "Mon 7 Dec \u00b7 20:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Al Hilal v Al Ain",
+      "market": "Match result - Home Win @ 1.29",
+      "score": "1-0",
+      "date_time": "Mon 7 Dec \u00b7 20:15 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Zaragoza v \u00c1guilas",
+      "market": "Match result - Home Win @ 1.30",
+      "score": "1-0",
+      "date_time": "Mon 7 Dec \u00b7 21:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Chelmsford v Hempstead",
+      "market": "Double chance - Home or Draw @ 1.17",
+      "score": "3-0",
+      "date_time": "Mon 7 Dec \u00b7 21:45 SAST",
+      "status": "won"
     },
     {
       "match": "Sevilla v M\u00e1laga",
@@ -89,10 +222,73 @@
       "status": "won"
     },
     {
+      "match": "Da Nang v Viettel",
+      "market": "Under 3.5 @ 1.20",
+      "score": "1-1",
+      "date_time": "Mon 7 Dec \u00b7 13:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Gil Vicente U23 v Leix\u00f5es U23",
+      "market": "Over 1.5 @ 1.14",
+      "score": "1-1",
+      "date_time": "Mon 7 Dec \u00b7 13:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Prishtina v Gjilani",
+      "market": "Home or Draw & Over 1.5 @ 1.49",
+      "score": "1-1",
+      "date_time": "Mon 7 Dec \u00b7 14:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Kerkennah v Soliman",
+      "market": "Under 3.5 @ 1.16",
+      "score": "0-2",
+      "date_time": "Mon 7 Dec \u00b7 15:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Hajer v Al Wehda",
+      "market": "Away or Draw & Over 1.5 @ 1.26",
+      "score": "1-1",
+      "date_time": "Mon 7 Dec \u00b7 16:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Sk\u00ebnderbeu v Teuta",
+      "market": "Under 3.5 @ 1.19",
+      "score": "1-2",
+      "date_time": "Mon 7 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Al Wasl v Al Ittihad",
+      "market": "Over 1.5 @ 1.11",
+      "score": "4-2",
+      "date_time": "Mon 7 Dec \u00b7 18:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Al-Qadsiah v Shamal",
+      "market": "Match result - Home Win @ 1.26",
+      "score": "3-2",
+      "date_time": "Mon 7 Dec \u00b7 18:00 SAST",
+      "status": "won"
+    },
+    {
       "match": "Ludogorets v Cherno more",
       "market": "Match result - Home Win @ 1.24",
       "score": "4-0",
       "date_time": "Mon 7 Dec \u00b7 18:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Rijeka v Lokomotiva",
+      "market": "Over 1.5 @ 1.17",
+      "score": "2-2",
+      "date_time": "Mon 7 Dec \u00b7 19:00 SAST",
       "status": "won"
     },
     {
@@ -103,10 +299,52 @@
       "status": "won"
     },
     {
+      "match": "Mirand\u00e9s v Extremadura",
+      "market": "Over 1.5 @ 1.19",
+      "score": "1-1",
+      "date_time": "Mon 7 Dec \u00b7 19:15 SAST",
+      "status": "won"
+    },
+    {
       "match": "C\u00f3rdoba v Las Palmas",
       "market": "Over 2.5 @ 1.36",
       "score": "4-1",
       "date_time": "Mon 7 Dec \u00b7 19:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "M Netanya v M. Petah Tikva",
+      "market": "Home or Draw & Over 1.5 @ 1.32",
+      "score": "3-1",
+      "date_time": "Mon 7 Dec \u00b7 19:45 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Anorthosis v AEK Larnaca",
+      "market": "Over 1.5 @ 1.29",
+      "score": "2-3",
+      "date_time": "Mon 7 Dec \u00b7 20:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Al Hilal v Al Ain",
+      "market": "Match result - Home Win @ 1.29",
+      "score": "1-0",
+      "date_time": "Mon 7 Dec \u00b7 20:15 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Zaragoza v \u00c1guilas",
+      "market": "Match result - Home Win @ 1.30",
+      "score": "1-0",
+      "date_time": "Mon 7 Dec \u00b7 21:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Chelmsford v Hempstead",
+      "market": "Double chance - Home or Draw @ 1.17",
+      "score": "3-0",
+      "date_time": "Mon 7 Dec \u00b7 21:45 SAST",
       "status": "won"
     },
     {
