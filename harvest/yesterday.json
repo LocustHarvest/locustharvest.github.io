@@ -1,77 +1,70 @@
 {
-  "date": "2026-12-15",
-  "after_url": "/harvest/2026-12-15/results/",
+  "date": "2026-12-16",
+  "after_url": "/harvest/2026-12-16/results/",
   "after": [
     {
-      "match": "Hazm v Al-Qadsiah",
-      "market": "Over 2.5 @ 1.40",
-      "score": "1-6",
-      "date_time": "Tue 15 Dec \u00b7 16:50 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Chippa Utd v AmaZulu",
-      "market": "Under 3.5 @ 1.15",
-      "score": "0-1",
-      "date_time": "Tue 15 Dec \u00b7 19:30 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Guiseley v Bamber Bridge",
-      "market": "Match result - Home Win @ 1.20",
-      "score": "3-0",
-      "date_time": "Tue 15 Dec \u00b7 21:45 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Halesowen v Peterb. Sports",
-      "market": "Match result - Home Win @ 1.57",
-      "score": "1-2",
-      "date_time": "Tue 15 Dec \u00b7 21:45 SAST",
+      "match": "Richards Bay v Pirates",
+      "market": "Match result - Away Win @ 1.40",
+      "score": "0-0",
+      "date_time": "Wed 16 Dec \u00b7 15:30 SAST",
       "status": "lost"
     },
     {
-      "match": "Ashton Utd v Bury",
-      "market": "Home Over 0.5 @ 1.26",
-      "score": "0-2",
-      "date_time": "Tue 15 Dec \u00b7 21:45 SAST",
+      "match": "Atromitos Athens v AEK Athens",
+      "market": "Match result - Away Win @ 1.50",
+      "score": "0-3",
+      "date_time": "Wed 16 Dec \u00b7 19:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "CD Castell\u00f3n v Albacete",
+      "market": "Match result - Home Win @ 1.58",
+      "score": "3-1",
+      "date_time": "Wed 16 Dec \u00b7 20:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Masry v Ghazl",
+      "market": "Match result - Home Win @ 1.64",
+      "score": "2-2",
+      "date_time": "Wed 16 Dec \u00b7 20:00 SAST",
       "status": "lost"
     },
     {
-      "match": "Chichester v Gloucester",
-      "market": "Home Over 1.5 @ 1.73",
+      "match": "HB K\u00f8ge v Benfica",
+      "market": "Over 2.5 @ 1.39",
       "score": "3-3",
-      "date_time": "Tue 15 Dec \u00b7 21:45 SAST",
+      "date_time": "Wed 16 Dec \u00b7 22:00 SAST",
       "status": "won"
+    },
+    {
+      "match": "Servette FC v Paris FC",
+      "market": "Over 2.5 @ 1.38",
+      "score": "0-1",
+      "date_time": "Wed 16 Dec \u00b7 22:00 SAST",
+      "status": "lost"
     }
   ],
   "winners": [
     {
-      "match": "Hazm v Al-Qadsiah",
-      "market": "Over 2.5 @ 1.40",
-      "score": "1-6",
-      "date_time": "Tue 15 Dec \u00b7 16:50 SAST",
+      "match": "Atromitos Athens v AEK Athens",
+      "market": "Match result - Away Win @ 1.50",
+      "score": "0-3",
+      "date_time": "Wed 16 Dec \u00b7 19:00 SAST",
       "status": "won"
     },
     {
-      "match": "Chippa Utd v AmaZulu",
-      "market": "Under 3.5 @ 1.15",
-      "score": "0-1",
-      "date_time": "Tue 15 Dec \u00b7 19:30 SAST",
+      "match": "CD Castell\u00f3n v Albacete",
+      "market": "Match result - Home Win @ 1.58",
+      "score": "3-1",
+      "date_time": "Wed 16 Dec \u00b7 20:00 SAST",
       "status": "won"
     },
     {
-      "match": "Guiseley v Bamber Bridge",
-      "market": "Match result - Home Win @ 1.20",
-      "score": "3-0",
-      "date_time": "Tue 15 Dec \u00b7 21:45 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Chichester v Gloucester",
-      "market": "Home Over 1.5 @ 1.73",
+      "match": "HB K\u00f8ge v Benfica",
+      "market": "Over 2.5 @ 1.39",
       "score": "3-3",
-      "date_time": "Tue 15 Dec \u00b7 21:45 SAST",
+      "date_time": "Wed 16 Dec \u00b7 22:00 SAST",
       "status": "won"
     }
   ]
