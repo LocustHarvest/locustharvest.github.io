@@ -1,70 +1,42 @@
 {
-  "date": "2026-12-16",
-  "after_url": "/harvest/2026-12-16/results/",
+  "date": "2026-12-17",
+  "after_url": "/harvest/2026-12-17/results/",
   "after": [
     {
-      "match": "Richards Bay v Pirates",
-      "market": "Match result - Away Win @ 1.40",
-      "score": "0-0",
-      "date_time": "Wed 16 Dec \u00b7 15:30 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "Atromitos Athens v AEK Athens",
-      "market": "Match result - Away Win @ 1.50",
+      "match": "Universitatea Craiova v FC Copenhagen",
+      "market": "Home Over 0.5 @ 1.30",
       "score": "0-3",
-      "date_time": "Wed 16 Dec \u00b7 19:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "CD Castell\u00f3n v Albacete",
-      "market": "Match result - Home Win @ 1.58",
-      "score": "3-1",
-      "date_time": "Wed 16 Dec \u00b7 20:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Masry v Ghazl",
-      "market": "Match result - Home Win @ 1.64",
-      "score": "2-2",
-      "date_time": "Wed 16 Dec \u00b7 20:00 SAST",
+      "date_time": "Thu 17 Dec \u00b7 22:00 SAST",
       "status": "lost"
     },
     {
-      "match": "HB K\u00f8ge v Benfica",
-      "market": "Over 2.5 @ 1.39",
-      "score": "3-3",
-      "date_time": "Wed 16 Dec \u00b7 22:00 SAST",
+      "match": "FC Midtjylland v Hajduk Split",
+      "market": "Home Over 1.5 @ 1.52",
+      "score": "0-0",
+      "date_time": "Thu 17 Dec \u00b7 22:00 SAST",
+      "status": "lost"
+    },
+    {
+      "match": "Crewe Alexandra v Salford City",
+      "market": "Over 1.5 @ 1.20",
+      "score": "1-1",
+      "date_time": "Thu 17 Dec \u00b7 22:00 SAST",
       "status": "won"
     },
     {
-      "match": "Servette FC v Paris FC",
-      "market": "Over 2.5 @ 1.38",
-      "score": "0-1",
-      "date_time": "Wed 16 Dec \u00b7 22:00 SAST",
+      "match": "Inchicore Ath. v Crumlin United",
+      "market": "Over 2.5 @ 1.27",
+      "score": "1-1",
+      "date_time": "Thu 17 Dec \u00b7 22:00 SAST",
       "status": "lost"
     }
   ],
   "winners": [
     {
-      "match": "Atromitos Athens v AEK Athens",
-      "market": "Match result - Away Win @ 1.50",
-      "score": "0-3",
-      "date_time": "Wed 16 Dec \u00b7 19:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "CD Castell\u00f3n v Albacete",
-      "market": "Match result - Home Win @ 1.58",
-      "score": "3-1",
-      "date_time": "Wed 16 Dec \u00b7 20:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "HB K\u00f8ge v Benfica",
-      "market": "Over 2.5 @ 1.39",
-      "score": "3-3",
-      "date_time": "Wed 16 Dec \u00b7 22:00 SAST",
+      "match": "Crewe Alexandra v Salford City",
+      "market": "Over 1.5 @ 1.20",
+      "score": "1-1",
+      "date_time": "Thu 17 Dec \u00b7 22:00 SAST",
       "status": "won"
     }
   ]
