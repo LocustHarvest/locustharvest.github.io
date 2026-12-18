@@ -1,42 +1,77 @@
 {
-  "date": "2026-12-17",
-  "after_url": "/harvest/2026-12-17/results/",
+  "date": "2026-12-18",
+  "after_url": "/harvest/2026-12-18/results/",
   "after": [
     {
-      "match": "Universitatea Craiova v FC Copenhagen",
-      "market": "Home Over 0.5 @ 1.30",
-      "score": "0-3",
-      "date_time": "Thu 17 Dec \u00b7 22:00 SAST",
+      "match": "Farul v Arge\u0219",
+      "market": "Under 3.5 @ 1.25",
+      "score": "3-1",
+      "date_time": "Fri 18 Dec \u00b7 17:00 SAST",
       "status": "lost"
     },
     {
-      "match": "FC Midtjylland v Hajduk Split",
-      "market": "Home Over 1.5 @ 1.52",
-      "score": "0-0",
-      "date_time": "Thu 17 Dec \u00b7 22:00 SAST",
+      "match": "Bursaspor v Umraniyespor",
+      "market": "Over 2.5 @ 1.60",
+      "score": "2-0",
+      "date_time": "Fri 18 Dec \u00b7 19:00 SAST",
       "status": "lost"
     },
     {
-      "match": "Crewe Alexandra v Salford City",
-      "market": "Over 1.5 @ 1.20",
-      "score": "1-1",
-      "date_time": "Thu 17 Dec \u00b7 22:00 SAST",
+      "match": "FC Viktoria K\u00f6ln 1904 v Waldhof Mannheim",
+      "market": "Match result - Home Win @ 1.59",
+      "score": "1-0",
+      "date_time": "Fri 18 Dec \u00b7 20:00 SAST",
       "status": "won"
     },
     {
-      "match": "Inchicore Ath. v Crumlin United",
-      "market": "Over 2.5 @ 1.27",
-      "score": "1-1",
-      "date_time": "Thu 17 Dec \u00b7 22:00 SAST",
-      "status": "lost"
+      "match": "Breda v Roda",
+      "market": "Match result - Home Win @ 1.52",
+      "score": "2-0",
+      "date_time": "Fri 18 Dec \u00b7 21:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "FC Dordrecht v Den Bosch",
+      "market": "Over 2.5 @ 1.44",
+      "score": "2-2",
+      "date_time": "Fri 18 Dec \u00b7 21:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "UD Logro\u00f1\u00e9s v Real Uni\u00f3n",
+      "market": "Under 3.5 @ 1.44",
+      "score": "3-0",
+      "date_time": "Fri 18 Dec \u00b7 21:30 SAST",
+      "status": "won"
     }
   ],
   "winners": [
     {
-      "match": "Crewe Alexandra v Salford City",
-      "market": "Over 1.5 @ 1.20",
-      "score": "1-1",
-      "date_time": "Thu 17 Dec \u00b7 22:00 SAST",
+      "match": "FC Viktoria K\u00f6ln 1904 v Waldhof Mannheim",
+      "market": "Match result - Home Win @ 1.59",
+      "score": "1-0",
+      "date_time": "Fri 18 Dec \u00b7 20:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Breda v Roda",
+      "market": "Match result - Home Win @ 1.52",
+      "score": "2-0",
+      "date_time": "Fri 18 Dec \u00b7 21:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "FC Dordrecht v Den Bosch",
+      "market": "Over 2.5 @ 1.44",
+      "score": "2-2",
+      "date_time": "Fri 18 Dec \u00b7 21:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "UD Logro\u00f1\u00e9s v Real Uni\u00f3n",
+      "market": "Under 3.5 @ 1.44",
+      "score": "3-0",
+      "date_time": "Fri 18 Dec \u00b7 21:30 SAST",
       "status": "won"
     }
   ]
