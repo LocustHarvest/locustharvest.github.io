@@ -1,329 +1,210 @@
 {
-  "date": "2026-12-19",
-  "after_url": "/harvest/2026-12-19/results/",
+  "date": "2026-12-20",
+  "after_url": "/harvest/2026-12-20/results/",
   "after": [
     {
-      "match": "Torku Konyaspor v Ey\u00fcpspor",
-      "market": "Match result - Home Win @ 1.26",
-      "score": "1-0",
-      "date_time": "Sat 19 Dec \u00b7 12:30 SAST",
+      "match": "Istanbulspor v Sivasspor",
+      "market": "BTTS \u2014 No @ 1.39",
+      "score": "3-0",
+      "date_time": "Sun 20 Dec \u00b7 12:30 SAST",
       "status": "won"
     },
     {
-      "match": "Soneja v Levante II",
-      "market": "Under 3.5 @ 1.21",
+      "match": "Olot v Pe\u00f1a Sport",
+      "market": "Home Over 0.5 @ 1.12",
       "score": "1-1",
-      "date_time": "Sat 19 Dec \u00b7 13:00 SAST",
+      "date_time": "Sun 20 Dec \u00b7 13:00 SAST",
       "status": "won"
     },
     {
-      "match": "Chiangrai Utd v Rasi Salai",
+      "match": "Buriram Utd v Lamphun",
       "market": "Match result - Home Win @ 1.21",
-      "score": "0-1",
-      "date_time": "Sat 19 Dec \u00b7 13:30 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "Ponferradina v Athletic II",
-      "market": "Under 3.5 @ 1.19",
-      "score": "0-0",
-      "date_time": "Sat 19 Dec \u00b7 14:00 SAST",
+      "score": "5-1",
+      "date_time": "Sun 20 Dec \u00b7 13:00 SAST",
       "status": "won"
     },
     {
-      "match": "Prachuap v Uthai Thani",
-      "market": "Double chance - Home or Away @ 1.23",
-      "score": "4-0",
-      "date_time": "Sat 19 Dec \u00b7 14:30 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Basaksehir v Erzurum BB",
-      "market": "Double chance - Home or Away @ 1.17",
-      "score": "1-1",
-      "date_time": "Sat 19 Dec \u00b7 15:00 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "Gosport v Plymouth P.",
-      "market": "Over 1.5 @ 1.16",
+      "match": "Navalcarnero v Albacete II",
+      "market": "Home Over 0.5 @ 1.10",
       "score": "2-2",
-      "date_time": "Sat 19 Dec \u00b7 17:00 SAST",
+      "date_time": "Sun 20 Dec \u00b7 13:00 SAST",
       "status": "won"
     },
     {
-      "match": "Cleethorpes v Leek",
-      "market": "Match result - Home Win @ 1.33",
-      "score": "1-2",
-      "date_time": "Sat 19 Dec \u00b7 17:00 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "Redcar Ath. v Gainsborough",
-      "market": "Over 1.5 @ 1.15",
-      "score": "3-3",
-      "date_time": "Sat 19 Dec \u00b7 17:00 SAST",
+      "match": "Racing Ferrol v Zamora",
+      "market": "Under 3.5 @ 1.21",
+      "score": "1-0",
+      "date_time": "Sun 20 Dec \u00b7 13:00 SAST",
       "status": "won"
     },
     {
-      "match": "Warrington v Stockton",
-      "market": "Over 1.5 @ 1.19",
-      "score": "2-2",
-      "date_time": "Sat 19 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Bishop's Stort v Worcester",
-      "market": "Over 1.5 @ 1.22",
-      "score": "2-1",
-      "date_time": "Sat 19 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Hanworth v Uxbridge",
-      "market": "Over 1.5 @ 1.15",
-      "score": "1-2",
-      "date_time": "Sat 19 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Taunton v Chippenham",
-      "market": "Over 2.5 @ 1.38",
-      "score": "2-1",
-      "date_time": "Sat 19 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "AFC Whyteleafe v Three Bridges",
-      "market": "Over 2.5 @ 1.25",
-      "score": "0-4",
-      "date_time": "Sat 19 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Burgess Hill v Lewes",
-      "market": "Double chance - Home or Away @ 1.21",
-      "score": "2-2",
-      "date_time": "Sat 19 Dec \u00b7 17:00 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "Debrecen v Paksi",
-      "market": "Over 2.5 @ 1.34",
-      "score": "2-3",
-      "date_time": "Sat 19 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Frome v Basingstoke",
-      "market": "Over 1.5 @ 1.15",
-      "score": "5-2",
-      "date_time": "Sat 19 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Oviedo II v Ourense",
-      "market": "Under 3.5 @ 1.20",
-      "score": "2-1",
-      "date_time": "Sat 19 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Betis II v Sevilla II",
-      "market": "Double chance - Home or Away @ 1.24",
-      "score": "3-0",
-      "date_time": "Sat 19 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Marco v S\u00e3o Jo\u00e3o Ver",
-      "market": "Under 3.5 @ 1.25",
+      "match": "Ratchaburi v Pattani",
+      "market": "Home Over 1.5 @ 1.30",
       "score": "2-0",
-      "date_time": "Sat 19 Dec \u00b7 17:00 SAST",
+      "date_time": "Sun 20 Dec \u00b7 14:00 SAST",
       "status": "won"
     },
     {
-      "match": "Galatasaray v Alanyaspor",
-      "market": "Match result - Home Win @ 1.16",
+      "match": "Hannover 96 v 1. FC Kaiserslautern",
+      "market": "Home Over 0.5 @ 1.15",
+      "score": "3-1",
+      "date_time": "Sun 20 Dec \u00b7 14:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Samsunspor v Gazi\u015fehir Gaziantep",
+      "market": "Home Over 0.5 @ 1.15",
       "score": "1-1",
-      "date_time": "Sat 19 Dec \u00b7 18:00 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "M\u00e1laga II v Alhaurino",
-      "market": "Over 1.5 @ 1.20",
-      "score": "2-2",
-      "date_time": "Sat 19 Dec \u00b7 18:00 SAST",
+      "date_time": "Sun 20 Dec \u00b7 15:00 SAST",
       "status": "won"
     },
     {
-      "match": "La Calzada v Haro Deportivo",
-      "market": "Over 1.5 @ 1.22",
+      "match": "Badajoz v Estepona",
+      "market": "Over 1.5 @ 1.23",
+      "score": "2-1",
+      "date_time": "Sun 20 Dec \u00b7 18:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Xerez v Mijas",
+      "market": "Home Over 0.5 @ 1.12",
+      "score": "2-1",
+      "date_time": "Sun 20 Dec \u00b7 18:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Lucena v CA Central",
+      "market": "Home Over 0.5 @ 1.12",
       "score": "0-1",
-      "date_time": "Sat 19 Dec \u00b7 18:00 SAST",
+      "date_time": "Sun 20 Dec \u00b7 18:30 SAST",
       "status": "lost"
     },
     {
-      "match": "Grasshopper Z\u00fcrich v FC Luzern",
-      "market": "Over 2.5 @ 1.25",
-      "score": "3-2",
-      "date_time": "Sat 19 Dec \u00b7 19:00 SAST",
+      "match": "SD Logro\u00f1\u00e9s v Tudelano",
+      "market": "Under 3.5 @ 1.27",
+      "score": "0-3",
+      "date_time": "Sun 20 Dec \u00b7 18:30 SAST",
       "status": "won"
     },
     {
-      "match": "Boto\u015fani v FCSB",
-      "market": "Double chance - Away or Draw @ 1.18",
-      "score": "0-0",
-      "date_time": "Sat 19 Dec \u00b7 19:00 SAST",
+      "match": "A Madrid III v Salamanca UDS",
+      "market": "Over 2.5 @ 1.55",
+      "score": "0-3",
+      "date_time": "Sun 20 Dec \u00b7 19:00 SAST",
       "status": "won"
     },
     {
-      "match": "Barcelona v Real Sociedad",
-      "market": "Match result - Home Win @ 1.15",
-      "score": "3-0",
-      "date_time": "Sat 19 Dec \u00b7 22:00 SAST",
+      "match": "Andorra CF v C\u00e1diz CF",
+      "market": "Home Over 0.5 @ 1.11",
+      "score": "1-0",
+      "date_time": "Sun 20 Dec \u00b7 19:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "CD Castell\u00f3n v Granada CF",
+      "market": "Match result - Home Win @ 1.45",
+      "score": "1-0",
+      "date_time": "Sun 20 Dec \u00b7 22:00 SAST",
       "status": "won"
     }
   ],
   "winners": [
     {
-      "match": "Torku Konyaspor v Ey\u00fcpspor",
-      "market": "Match result - Home Win @ 1.26",
-      "score": "1-0",
-      "date_time": "Sat 19 Dec \u00b7 12:30 SAST",
+      "match": "Istanbulspor v Sivasspor",
+      "market": "BTTS \u2014 No @ 1.39",
+      "score": "3-0",
+      "date_time": "Sun 20 Dec \u00b7 12:30 SAST",
       "status": "won"
     },
     {
-      "match": "Soneja v Levante II",
-      "market": "Under 3.5 @ 1.21",
+      "match": "Olot v Pe\u00f1a Sport",
+      "market": "Home Over 0.5 @ 1.12",
       "score": "1-1",
-      "date_time": "Sat 19 Dec \u00b7 13:00 SAST",
+      "date_time": "Sun 20 Dec \u00b7 13:00 SAST",
       "status": "won"
     },
     {
-      "match": "Ponferradina v Athletic II",
-      "market": "Under 3.5 @ 1.19",
-      "score": "0-0",
-      "date_time": "Sat 19 Dec \u00b7 14:00 SAST",
+      "match": "Buriram Utd v Lamphun",
+      "market": "Match result - Home Win @ 1.21",
+      "score": "5-1",
+      "date_time": "Sun 20 Dec \u00b7 13:00 SAST",
       "status": "won"
     },
     {
-      "match": "Prachuap v Uthai Thani",
-      "market": "Double chance - Home or Away @ 1.23",
-      "score": "4-0",
-      "date_time": "Sat 19 Dec \u00b7 14:30 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Gosport v Plymouth P.",
-      "market": "Over 1.5 @ 1.16",
+      "match": "Navalcarnero v Albacete II",
+      "market": "Home Over 0.5 @ 1.10",
       "score": "2-2",
-      "date_time": "Sat 19 Dec \u00b7 17:00 SAST",
+      "date_time": "Sun 20 Dec \u00b7 13:00 SAST",
       "status": "won"
     },
     {
-      "match": "Redcar Ath. v Gainsborough",
-      "market": "Over 1.5 @ 1.15",
-      "score": "3-3",
-      "date_time": "Sat 19 Dec \u00b7 17:00 SAST",
+      "match": "Racing Ferrol v Zamora",
+      "market": "Under 3.5 @ 1.21",
+      "score": "1-0",
+      "date_time": "Sun 20 Dec \u00b7 13:00 SAST",
       "status": "won"
     },
     {
-      "match": "Warrington v Stockton",
-      "market": "Over 1.5 @ 1.19",
-      "score": "2-2",
-      "date_time": "Sat 19 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Bishop's Stort v Worcester",
-      "market": "Over 1.5 @ 1.22",
-      "score": "2-1",
-      "date_time": "Sat 19 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Hanworth v Uxbridge",
-      "market": "Over 1.5 @ 1.15",
-      "score": "1-2",
-      "date_time": "Sat 19 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Taunton v Chippenham",
-      "market": "Over 2.5 @ 1.38",
-      "score": "2-1",
-      "date_time": "Sat 19 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "AFC Whyteleafe v Three Bridges",
-      "market": "Over 2.5 @ 1.25",
-      "score": "0-4",
-      "date_time": "Sat 19 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Debrecen v Paksi",
-      "market": "Over 2.5 @ 1.34",
-      "score": "2-3",
-      "date_time": "Sat 19 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Frome v Basingstoke",
-      "market": "Over 1.5 @ 1.15",
-      "score": "5-2",
-      "date_time": "Sat 19 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Oviedo II v Ourense",
-      "market": "Under 3.5 @ 1.20",
-      "score": "2-1",
-      "date_time": "Sat 19 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Betis II v Sevilla II",
-      "market": "Double chance - Home or Away @ 1.24",
-      "score": "3-0",
-      "date_time": "Sat 19 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Marco v S\u00e3o Jo\u00e3o Ver",
-      "market": "Under 3.5 @ 1.25",
+      "match": "Ratchaburi v Pattani",
+      "market": "Home Over 1.5 @ 1.30",
       "score": "2-0",
-      "date_time": "Sat 19 Dec \u00b7 17:00 SAST",
+      "date_time": "Sun 20 Dec \u00b7 14:00 SAST",
       "status": "won"
     },
     {
-      "match": "M\u00e1laga II v Alhaurino",
-      "market": "Over 1.5 @ 1.20",
-      "score": "2-2",
-      "date_time": "Sat 19 Dec \u00b7 18:00 SAST",
+      "match": "Hannover 96 v 1. FC Kaiserslautern",
+      "market": "Home Over 0.5 @ 1.15",
+      "score": "3-1",
+      "date_time": "Sun 20 Dec \u00b7 14:30 SAST",
       "status": "won"
     },
     {
-      "match": "Grasshopper Z\u00fcrich v FC Luzern",
-      "market": "Over 2.5 @ 1.25",
-      "score": "3-2",
-      "date_time": "Sat 19 Dec \u00b7 19:00 SAST",
+      "match": "Samsunspor v Gazi\u015fehir Gaziantep",
+      "market": "Home Over 0.5 @ 1.15",
+      "score": "1-1",
+      "date_time": "Sun 20 Dec \u00b7 15:00 SAST",
       "status": "won"
     },
     {
-      "match": "Boto\u015fani v FCSB",
-      "market": "Double chance - Away or Draw @ 1.18",
-      "score": "0-0",
-      "date_time": "Sat 19 Dec \u00b7 19:00 SAST",
+      "match": "Badajoz v Estepona",
+      "market": "Over 1.5 @ 1.23",
+      "score": "2-1",
+      "date_time": "Sun 20 Dec \u00b7 18:00 SAST",
       "status": "won"
     },
     {
-      "match": "Barcelona v Real Sociedad",
-      "market": "Match result - Home Win @ 1.15",
-      "score": "3-0",
-      "date_time": "Sat 19 Dec \u00b7 22:00 SAST",
+      "match": "Xerez v Mijas",
+      "market": "Home Over 0.5 @ 1.12",
+      "score": "2-1",
+      "date_time": "Sun 20 Dec \u00b7 18:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "SD Logro\u00f1\u00e9s v Tudelano",
+      "market": "Under 3.5 @ 1.27",
+      "score": "0-3",
+      "date_time": "Sun 20 Dec \u00b7 18:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "A Madrid III v Salamanca UDS",
+      "market": "Over 2.5 @ 1.55",
+      "score": "0-3",
+      "date_time": "Sun 20 Dec \u00b7 19:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Andorra CF v C\u00e1diz CF",
+      "market": "Home Over 0.5 @ 1.11",
+      "score": "1-0",
+      "date_time": "Sun 20 Dec \u00b7 19:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "CD Castell\u00f3n v Granada CF",
+      "market": "Match result - Home Win @ 1.45",
+      "score": "1-0",
+      "date_time": "Sun 20 Dec \u00b7 22:00 SAST",
       "status": "won"
     }
   ]
