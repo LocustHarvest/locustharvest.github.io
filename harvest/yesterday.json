@@ -3,6 +3,97 @@
   "after_url": "/harvest/2026-12-22/results/",
   "after": [
     {
+      "match": "Java Utd v PSS Sleman",
+      "market": "Match result - Home Win @ 1.36",
+      "score": "3-3",
+      "date_time": "Tue 22 Dec \u00b7 10:30 SAST",
+      "status": "lost"
+    },
+    {
+      "match": "Saipa v Fard",
+      "market": "Double chance - Home or Draw @ 1.48",
+      "score": "4-0",
+      "date_time": "Tue 22 Dec \u00b7 12:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Braga U23 v Estrela U23",
+      "market": "Home or Draw & Over 1.5 @ 1.30",
+      "score": "1-2",
+      "date_time": "Tue 22 Dec \u00b7 13:00 SAST",
+      "status": "lost"
+    },
+    {
+      "match": "Persijap v Persija",
+      "market": "Match result - Away Win @ 1.21",
+      "score": "1-4",
+      "date_time": "Tue 22 Dec \u00b7 14:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Persebaya v Persik",
+      "market": "Over 1.5 @ 1.25",
+      "score": "0-2",
+      "date_time": "Tue 22 Dec \u00b7 14:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Al Raed v Al Jandal",
+      "market": "Over 1.5 @ 1.22",
+      "score": "2-1",
+      "date_time": "Tue 22 Dec \u00b7 14:15 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Abu Qair Semad v Wadi Degla",
+      "market": "Double chance - Home or Draw @ 1.55",
+      "score": "0-0",
+      "date_time": "Tue 22 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Gil Vicente U23 v Benfica U23",
+      "market": "Over 2.5 @ 1.38",
+      "score": "1-2",
+      "date_time": "Tue 22 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Estoril U23 v Vizela U23",
+      "market": "Over 2.5 @ 1.52",
+      "score": "2-1",
+      "date_time": "Tue 22 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Moreirense U23 v Uni\u00e3o Leiria",
+      "market": "Home or Draw & Over 1.5 @ 1.34",
+      "score": "3-2",
+      "date_time": "Tue 22 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Torreense U23 v Maritimo U23",
+      "market": "Over 2.5 @ 1.38",
+      "score": "4-1",
+      "date_time": "Tue 22 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Jeddah v Al Anwar",
+      "market": "Over 1.5 @ 1.28",
+      "score": "2-1",
+      "date_time": "Tue 22 Dec \u00b7 17:25 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Fenerbahce v Erzincanspor",
+      "market": "Over 2.5 @ 1.32",
+      "score": "6-1",
+      "date_time": "Tue 22 Dec \u00b7 19:30 SAST",
+      "status": "won"
+    },
+    {
       "match": "Ghazl v Mokawloon",
       "market": "Double chance - Home or Draw @ 1.44",
       "score": "1-1",
@@ -14,6 +105,20 @@
       "market": "Match result - Home Win @ 1.36",
       "score": "3-2",
       "date_time": "Tue 22 Dec \u00b7 20:45 SAST",
+      "status": "won"
+    },
+    {
+      "match": "West Ham U21 v Millwall U21",
+      "market": "Over 2.5 @ 1.36",
+      "score": "1-0",
+      "date_time": "Tue 22 Dec \u00b7 21:00 SAST",
+      "status": "lost"
+    },
+    {
+      "match": "Charlton U21 v Stoke City U21",
+      "market": "Over 2.5 @ 1.25",
+      "score": "2-2",
+      "date_time": "Tue 22 Dec \u00b7 21:00 SAST",
       "status": "won"
     },
     {
@@ -29,6 +134,20 @@
       "score": "3-1",
       "date_time": "Tue 22 Dec \u00b7 21:00 SAST",
       "status": "won"
+    },
+    {
+      "match": "Taunton v Frome",
+      "market": "Over 2.5 @ 1.38",
+      "score": "2-2",
+      "date_time": "Tue 22 Dec \u00b7 21:45 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Caernarfon v Haverfordwest",
+      "market": "Match result - Home Win @ 1.36",
+      "score": "0-0",
+      "date_time": "Tue 22 Dec \u00b7 21:45 SAST",
+      "status": "lost"
     },
     {
       "match": "Inter v Lazio",
@@ -47,6 +166,83 @@
   ],
   "winners": [
     {
+      "match": "Saipa v Fard",
+      "market": "Double chance - Home or Draw @ 1.48",
+      "score": "4-0",
+      "date_time": "Tue 22 Dec \u00b7 12:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Persijap v Persija",
+      "market": "Match result - Away Win @ 1.21",
+      "score": "1-4",
+      "date_time": "Tue 22 Dec \u00b7 14:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Persebaya v Persik",
+      "market": "Over 1.5 @ 1.25",
+      "score": "0-2",
+      "date_time": "Tue 22 Dec \u00b7 14:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Al Raed v Al Jandal",
+      "market": "Over 1.5 @ 1.22",
+      "score": "2-1",
+      "date_time": "Tue 22 Dec \u00b7 14:15 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Abu Qair Semad v Wadi Degla",
+      "market": "Double chance - Home or Draw @ 1.55",
+      "score": "0-0",
+      "date_time": "Tue 22 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Gil Vicente U23 v Benfica U23",
+      "market": "Over 2.5 @ 1.38",
+      "score": "1-2",
+      "date_time": "Tue 22 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Estoril U23 v Vizela U23",
+      "market": "Over 2.5 @ 1.52",
+      "score": "2-1",
+      "date_time": "Tue 22 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Moreirense U23 v Uni\u00e3o Leiria",
+      "market": "Home or Draw & Over 1.5 @ 1.34",
+      "score": "3-2",
+      "date_time": "Tue 22 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Torreense U23 v Maritimo U23",
+      "market": "Over 2.5 @ 1.38",
+      "score": "4-1",
+      "date_time": "Tue 22 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Jeddah v Al Anwar",
+      "market": "Over 1.5 @ 1.28",
+      "score": "2-1",
+      "date_time": "Tue 22 Dec \u00b7 17:25 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Fenerbahce v Erzincanspor",
+      "market": "Over 2.5 @ 1.32",
+      "score": "6-1",
+      "date_time": "Tue 22 Dec \u00b7 19:30 SAST",
+      "status": "won"
+    },
+    {
       "match": "Ghazl v Mokawloon",
       "market": "Double chance - Home or Draw @ 1.44",
       "score": "1-1",
@@ -61,6 +257,13 @@
       "status": "won"
     },
     {
+      "match": "Charlton U21 v Stoke City U21",
+      "market": "Over 2.5 @ 1.25",
+      "score": "2-2",
+      "date_time": "Tue 22 Dec \u00b7 21:00 SAST",
+      "status": "won"
+    },
+    {
       "match": "Luton v Crystal Palace U21",
       "market": "Over 3.5 @ 1.50",
       "score": "5-1",
@@ -72,6 +275,13 @@
       "market": "Match result - Home Win @ 1.43",
       "score": "3-1",
       "date_time": "Tue 22 Dec \u00b7 21:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Taunton v Frome",
+      "market": "Over 2.5 @ 1.38",
+      "score": "2-2",
+      "date_time": "Tue 22 Dec \u00b7 21:45 SAST",
       "status": "won"
     },
     {
