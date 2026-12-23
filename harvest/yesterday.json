@@ -1,196 +1,91 @@
 {
-  "date": "2026-12-21",
-  "after_url": "/harvest/2026-12-21/results/",
+  "date": "2026-12-22",
+  "after_url": "/harvest/2026-12-22/results/",
   "after": [
     {
-      "match": "Adhyaksa v PSM Makassar",
-      "market": "Over 1.5 @ 1.22",
-      "score": "2-2",
-      "date_time": "Mon 21 Dec \u00b7 10:30 SAST",
+      "match": "Ghazl v Mokawloon",
+      "market": "Double chance - Home or Draw @ 1.44",
+      "score": "1-1",
+      "date_time": "Tue 22 Dec \u00b7 20:00 SAST",
       "status": "won"
     },
     {
-      "match": "Bengaluru Utd v Chanmari",
-      "market": "Over 1.5 @ 1.22",
-      "score": "0-1",
-      "date_time": "Mon 21 Dec \u00b7 12:00 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "Imisli v Sabah",
-      "market": "Over 1.5 @ 1.21",
-      "score": "0-5",
-      "date_time": "Mon 21 Dec \u00b7 12:30 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Da Nang v CAND",
-      "market": "Over 1.5 @ 1.23",
-      "score": "2-3",
-      "date_time": "Mon 21 Dec \u00b7 13:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "B\u1eafc Ninh v Thanh H\u00f3a",
-      "market": "Over 1.5 @ 1.29",
-      "score": "0-1",
-      "date_time": "Mon 21 Dec \u00b7 13:00 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "Hai Phong v Ho Chi Minh",
-      "market": "Over 1.5 @ 1.24",
-      "score": "1-3",
-      "date_time": "Mon 21 Dec \u00b7 13:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Jeel v Al Bukayriyah",
-      "market": "Over 1.5 @ 1.30",
-      "score": "2-1",
-      "date_time": "Mon 21 Dec \u00b7 14:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Safa v Qarabag",
-      "market": "Away or Draw & Over 1.5 @ 1.23",
-      "score": "2-2",
-      "date_time": "Mon 21 Dec \u00b7 16:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Ittifaq v Khalidiya",
-      "market": "Over 1.5 @ 1.20",
-      "score": "0-1",
-      "date_time": "Mon 21 Dec \u00b7 18:00 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "VfL Wolfsburg v Union Berlin",
-      "market": "Over 2.5 @ 1.25",
-      "score": "4-1",
-      "date_time": "Mon 21 Dec \u00b7 19:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Trabzonspor v Kocaelispor",
-      "market": "Home or Draw & Over 1.5 @ 1.28",
-      "score": "0-1",
-      "date_time": "Mon 21 Dec \u00b7 19:00 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "HamKam v Kongsvinger",
-      "market": "Home or Draw & Over 1.5 @ 1.27",
-      "score": "1-0",
-      "date_time": "Mon 21 Dec \u00b7 19:00 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "Everton U21 v WBA U21",
-      "market": "Over 2.5 @ 1.28",
-      "score": "5-3",
-      "date_time": "Mon 21 Dec \u00b7 21:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Leicester U21 v Chelsea U21",
-      "market": "Over 2.5 @ 1.26",
-      "score": "2-1",
-      "date_time": "Mon 21 Dec \u00b7 21:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Birmingham U21 v Reading U21",
-      "market": "Away or Draw & Over 1.5 @ 1.29",
-      "score": "1-2",
-      "date_time": "Mon 21 Dec \u00b7 21:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Tottenham U21 v Brighton U21",
-      "market": "Over 2.5 @ 1.28",
+      "match": "Braga v Acad\u00e9mico de Viseu",
+      "market": "Match result - Home Win @ 1.36",
       "score": "3-2",
-      "date_time": "Mon 21 Dec \u00b7 21:00 SAST",
+      "date_time": "Tue 22 Dec \u00b7 20:45 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Luton v Crystal Palace U21",
+      "market": "Over 3.5 @ 1.50",
+      "score": "5-1",
+      "date_time": "Tue 22 Dec \u00b7 21:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Wycombe Wanderers v Arsenal U21",
+      "market": "Match result - Home Win @ 1.43",
+      "score": "3-1",
+      "date_time": "Tue 22 Dec \u00b7 21:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Inter v Lazio",
+      "market": "Under 4.5 @ 1.25",
+      "score": "1-2",
+      "date_time": "Tue 22 Dec \u00b7 22:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Sporting Lisbon v Estoril",
+      "market": "Over 2.5 @ 1.31",
+      "score": "3-1",
+      "date_time": "Tue 22 Dec \u00b7 22:45 SAST",
       "status": "won"
     }
   ],
   "winners": [
     {
-      "match": "Adhyaksa v PSM Makassar",
-      "market": "Over 1.5 @ 1.22",
-      "score": "2-2",
-      "date_time": "Mon 21 Dec \u00b7 10:30 SAST",
+      "match": "Ghazl v Mokawloon",
+      "market": "Double chance - Home or Draw @ 1.44",
+      "score": "1-1",
+      "date_time": "Tue 22 Dec \u00b7 20:00 SAST",
       "status": "won"
     },
     {
-      "match": "Imisli v Sabah",
-      "market": "Over 1.5 @ 1.21",
-      "score": "0-5",
-      "date_time": "Mon 21 Dec \u00b7 12:30 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Da Nang v CAND",
-      "market": "Over 1.5 @ 1.23",
-      "score": "2-3",
-      "date_time": "Mon 21 Dec \u00b7 13:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Hai Phong v Ho Chi Minh",
-      "market": "Over 1.5 @ 1.24",
-      "score": "1-3",
-      "date_time": "Mon 21 Dec \u00b7 13:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Jeel v Al Bukayriyah",
-      "market": "Over 1.5 @ 1.30",
-      "score": "2-1",
-      "date_time": "Mon 21 Dec \u00b7 14:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Safa v Qarabag",
-      "market": "Away or Draw & Over 1.5 @ 1.23",
-      "score": "2-2",
-      "date_time": "Mon 21 Dec \u00b7 16:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "VfL Wolfsburg v Union Berlin",
-      "market": "Over 2.5 @ 1.25",
-      "score": "4-1",
-      "date_time": "Mon 21 Dec \u00b7 19:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Everton U21 v WBA U21",
-      "market": "Over 2.5 @ 1.28",
-      "score": "5-3",
-      "date_time": "Mon 21 Dec \u00b7 21:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Leicester U21 v Chelsea U21",
-      "market": "Over 2.5 @ 1.26",
-      "score": "2-1",
-      "date_time": "Mon 21 Dec \u00b7 21:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Birmingham U21 v Reading U21",
-      "market": "Away or Draw & Over 1.5 @ 1.29",
-      "score": "1-2",
-      "date_time": "Mon 21 Dec \u00b7 21:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Tottenham U21 v Brighton U21",
-      "market": "Over 2.5 @ 1.28",
+      "match": "Braga v Acad\u00e9mico de Viseu",
+      "market": "Match result - Home Win @ 1.36",
       "score": "3-2",
-      "date_time": "Mon 21 Dec \u00b7 21:00 SAST",
+      "date_time": "Tue 22 Dec \u00b7 20:45 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Luton v Crystal Palace U21",
+      "market": "Over 3.5 @ 1.50",
+      "score": "5-1",
+      "date_time": "Tue 22 Dec \u00b7 21:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Wycombe Wanderers v Arsenal U21",
+      "market": "Match result - Home Win @ 1.43",
+      "score": "3-1",
+      "date_time": "Tue 22 Dec \u00b7 21:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Inter v Lazio",
+      "market": "Under 4.5 @ 1.25",
+      "score": "1-2",
+      "date_time": "Tue 22 Dec \u00b7 22:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Sporting Lisbon v Estoril",
+      "market": "Over 2.5 @ 1.31",
+      "score": "3-1",
+      "date_time": "Tue 22 Dec \u00b7 22:45 SAST",
       "status": "won"
     }
   ]
