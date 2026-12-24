@@ -127,6 +127,20 @@
       "score": "1-1",
       "date_time": "Wed 23 Dec \u00b7 20:00 SAST",
       "status": "lost"
+    },
+    {
+      "match": "Elgin v Forfar",
+      "market": "Home or Draw & Over 1.5 @ 1.30",
+      "score": "0-4",
+      "date_time": "Wed 23 Dec \u00b7 21:45 SAST",
+      "status": "lost"
+    },
+    {
+      "match": "Ross County v Montrose",
+      "market": "Over 2.5 @ 1.24",
+      "score": "0-0",
+      "date_time": "Wed 23 Dec \u00b7 21:45 SAST",
+      "status": "lost"
     }
   ],
   "winners": [
