@@ -1,6 +1,169 @@
 {
-  "date": "2026-12-24",
-  "after_url": "/harvest/2026-12-24/results/",
-  "after": [],
-  "winners": []
+  "date": "2026-12-25",
+  "after_url": "/harvest/2026-12-25/results/",
+  "after": [
+    {
+      "match": "Seka El Hadid v Pharco",
+      "market": "Double chance - Home or Draw @ 1.50",
+      "score": "1-2",
+      "date_time": "Fri 25 Dec \u00b7 14:30 SAST",
+      "status": "lost"
+    },
+    {
+      "match": "Proxy v El Dakhleya",
+      "market": "Double chance - Away or Draw @ 1.54",
+      "score": "2-2",
+      "date_time": "Fri 25 Dec \u00b7 14:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Emirates v Dibba Hisn",
+      "market": "Over 2.5 @ 1.51",
+      "score": "2-2",
+      "date_time": "Fri 25 Dec \u00b7 14:45 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Persepolis v Chadormalu",
+      "market": "Home or Draw & Over 1.5 @ 1.30",
+      "score": "1-0",
+      "date_time": "Fri 25 Dec \u00b7 14:45 SAST",
+      "status": "lost"
+    },
+    {
+      "match": "Shabab v Mjees",
+      "market": "Match result - Home Win @ 1.23",
+      "score": "2-0",
+      "date_time": "Fri 25 Dec \u00b7 14:45 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Foolad v Gol Gohar",
+      "market": "Under 3.5 @ 1.37",
+      "score": "0-0",
+      "date_time": "Fri 25 Dec \u00b7 15:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Ramtha v Wehdat",
+      "market": "Over 1.5 @ 1.41",
+      "score": "2-2",
+      "date_time": "Fri 25 Dec \u00b7 16:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Djidjel v MO B\u00e9ja\u00efa",
+      "market": "Under 2.5 @ 1.45",
+      "score": "0-0",
+      "date_time": "Fri 25 Dec \u00b7 16:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Paradou v NC Magra",
+      "market": "Home or Draw & Under 3.5 @ 1.47",
+      "score": "4-1",
+      "date_time": "Fri 25 Dec \u00b7 16:00 SAST",
+      "status": "lost"
+    },
+    {
+      "match": "JSM Skikda v MO Constantine",
+      "market": "Home or Draw & Under 3.5 @ 1.47",
+      "score": "2-0",
+      "date_time": "Fri 25 Dec \u00b7 16:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "ES Mostaganem v RC Arba\u00e2",
+      "market": "Home or Draw & Under 3.5 @ 1.52",
+      "score": "3-0",
+      "date_time": "Fri 25 Dec \u00b7 16:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Shabab Al Ahli v Al Wahda",
+      "market": "Home Over 1.5 @ 1.62",
+      "score": "1-2",
+      "date_time": "Fri 25 Dec \u00b7 17:35 SAST",
+      "status": "lost"
+    },
+    {
+      "match": "Nasr v Fanja",
+      "market": "Under 2.5 @ 1.46",
+      "score": "0-0",
+      "date_time": "Fri 25 Dec \u00b7 17:45 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Al Reef v Hala",
+      "market": "Home or Draw & Under 4.5 @ 1.40",
+      "score": "1-3",
+      "date_time": "Fri 25 Dec \u00b7 18:00 SAST",
+      "status": "lost"
+    }
+  ],
+  "winners": [
+    {
+      "match": "Proxy v El Dakhleya",
+      "market": "Double chance - Away or Draw @ 1.54",
+      "score": "2-2",
+      "date_time": "Fri 25 Dec \u00b7 14:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Emirates v Dibba Hisn",
+      "market": "Over 2.5 @ 1.51",
+      "score": "2-2",
+      "date_time": "Fri 25 Dec \u00b7 14:45 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Shabab v Mjees",
+      "market": "Match result - Home Win @ 1.23",
+      "score": "2-0",
+      "date_time": "Fri 25 Dec \u00b7 14:45 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Foolad v Gol Gohar",
+      "market": "Under 3.5 @ 1.37",
+      "score": "0-0",
+      "date_time": "Fri 25 Dec \u00b7 15:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Ramtha v Wehdat",
+      "market": "Over 1.5 @ 1.41",
+      "score": "2-2",
+      "date_time": "Fri 25 Dec \u00b7 16:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Djidjel v MO B\u00e9ja\u00efa",
+      "market": "Under 2.5 @ 1.45",
+      "score": "0-0",
+      "date_time": "Fri 25 Dec \u00b7 16:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "JSM Skikda v MO Constantine",
+      "market": "Home or Draw & Under 3.5 @ 1.47",
+      "score": "2-0",
+      "date_time": "Fri 25 Dec \u00b7 16:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "ES Mostaganem v RC Arba\u00e2",
+      "market": "Home or Draw & Under 3.5 @ 1.52",
+      "score": "3-0",
+      "date_time": "Fri 25 Dec \u00b7 16:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Nasr v Fanja",
+      "market": "Under 2.5 @ 1.46",
+      "score": "0-0",
+      "date_time": "Fri 25 Dec \u00b7 17:45 SAST",
+      "status": "won"
+    }
+  ]
 }
