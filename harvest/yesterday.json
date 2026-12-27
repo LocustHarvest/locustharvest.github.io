@@ -1,168 +1,392 @@
 {
-  "date": "2026-12-25",
-  "after_url": "/harvest/2026-12-25/results/",
+  "date": "2026-12-26",
+  "after_url": "/harvest/2026-12-26/results/",
   "after": [
     {
-      "match": "Seka El Hadid v Pharco",
-      "market": "Double chance - Home or Draw @ 1.50",
+      "match": "Western Sydney Wanderers v Newcastle Jets FC",
+      "market": "Over 2.5 @ 1.28",
+      "score": "4-2",
+      "date_time": "Sat 26 Dec \u00b7 10:40 SAST",
+      "status": "won"
+    },
+    {
+      "match": "H. Kfar Saba U19 v M. Tikva U19",
+      "market": "Over 2.5 @ 1.32",
+      "score": "1-1",
+      "date_time": "Sat 26 Dec \u00b7 11:00 SAST",
+      "status": "lost"
+    },
+    {
+      "match": "R. LeZion U19 v H. Tel Aviv U19",
+      "market": "Over 2.5 @ 1.30",
       "score": "1-2",
-      "date_time": "Fri 25 Dec \u00b7 14:30 SAST",
-      "status": "lost"
+      "date_time": "Sat 26 Dec \u00b7 12:15 SAST",
+      "status": "won"
     },
     {
-      "match": "Proxy v El Dakhleya",
-      "market": "Double chance - Away or Draw @ 1.54",
+      "match": "Barry Town v Penybont",
+      "market": "Over 1.5 @ 1.20",
+      "score": "0-2",
+      "date_time": "Sat 26 Dec \u00b7 14:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Club Brugge v Charleroi",
+      "market": "Home Over 1.5 @ 1.26",
       "score": "2-2",
-      "date_time": "Fri 25 Dec \u00b7 14:30 SAST",
+      "date_time": "Sat 26 Dec \u00b7 14:30 SAST",
       "status": "won"
     },
     {
-      "match": "Emirates v Dibba Hisn",
-      "market": "Over 2.5 @ 1.51",
-      "score": "2-2",
-      "date_time": "Fri 25 Dec \u00b7 14:45 SAST",
+      "match": "Sopoti v Pogradeci",
+      "market": "BTTS \u2014 No @ 1.56",
+      "score": "0-1",
+      "date_time": "Sat 26 Dec \u00b7 14:30 SAST",
       "status": "won"
     },
     {
-      "match": "Persepolis v Chadormalu",
-      "market": "Home or Draw & Over 1.5 @ 1.30",
-      "score": "1-0",
-      "date_time": "Fri 25 Dec \u00b7 14:45 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "Shabab v Mjees",
-      "market": "Match result - Home Win @ 1.23",
-      "score": "2-0",
-      "date_time": "Fri 25 Dec \u00b7 14:45 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Foolad v Gol Gohar",
-      "market": "Under 3.5 @ 1.37",
-      "score": "0-0",
-      "date_time": "Fri 25 Dec \u00b7 15:30 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Ramtha v Wehdat",
-      "market": "Over 1.5 @ 1.41",
-      "score": "2-2",
-      "date_time": "Fri 25 Dec \u00b7 16:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Djidjel v MO B\u00e9ja\u00efa",
-      "market": "Under 2.5 @ 1.45",
-      "score": "0-0",
-      "date_time": "Fri 25 Dec \u00b7 16:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Paradou v NC Magra",
-      "market": "Home or Draw & Under 3.5 @ 1.47",
-      "score": "4-1",
-      "date_time": "Fri 25 Dec \u00b7 16:00 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "JSM Skikda v MO Constantine",
-      "market": "Home or Draw & Under 3.5 @ 1.47",
-      "score": "2-0",
-      "date_time": "Fri 25 Dec \u00b7 16:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "ES Mostaganem v RC Arba\u00e2",
-      "market": "Home or Draw & Under 3.5 @ 1.52",
-      "score": "3-0",
-      "date_time": "Fri 25 Dec \u00b7 16:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Shabab Al Ahli v Al Wahda",
-      "market": "Home Over 1.5 @ 1.62",
-      "score": "1-2",
-      "date_time": "Fri 25 Dec \u00b7 17:35 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "Nasr v Fanja",
-      "market": "Under 2.5 @ 1.46",
-      "score": "0-0",
-      "date_time": "Fri 25 Dec \u00b7 17:45 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Al Reef v Hala",
-      "market": "Home or Draw & Under 4.5 @ 1.40",
+      "match": "Stockton v Workington",
+      "market": "Double chance - Home or Draw @ 1.21",
       "score": "1-3",
-      "date_time": "Fri 25 Dec \u00b7 18:00 SAST",
+      "date_time": "Sat 26 Dec \u00b7 15:00 SAST",
       "status": "lost"
+    },
+    {
+      "match": "Al Waab v AL Duhail",
+      "market": "Over 1.5 @ 1.21",
+      "score": "1-4",
+      "date_time": "Sat 26 Dec \u00b7 15:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Llanelli Town v Swansea Uni",
+      "market": "Over 2.5 @ 1.22",
+      "score": "2-4",
+      "date_time": "Sat 26 Dec \u00b7 16:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Connah's Quay v The New Saints",
+      "market": "Over 1.5 @ 1.21",
+      "score": "1-3",
+      "date_time": "Sat 26 Dec \u00b7 16:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Luton v Bromley FC",
+      "market": "Over 2.5 @ 1.36",
+      "score": "5-0",
+      "date_time": "Sat 26 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Leicester City v Wimbledon",
+      "market": "Home Over 1.5 @ 1.28",
+      "score": "4-1",
+      "date_time": "Sat 26 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Cheltenham Town v Port Vale",
+      "market": "Over 1.5 @ 1.22",
+      "score": "1-1",
+      "date_time": "Sat 26 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Fulham v Brighton and Hove Albion",
+      "market": "Over 1.5 @ 1.22",
+      "score": "0-4",
+      "date_time": "Sat 26 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Everton v Sunderland",
+      "market": "Over 1.5 @ 1.33",
+      "score": "0-2",
+      "date_time": "Sat 26 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Celtic v Motherwell",
+      "market": "Over 2.5 @ 1.27",
+      "score": "1-1",
+      "date_time": "Sat 26 Dec \u00b7 17:00 SAST",
+      "status": "lost"
+    },
+    {
+      "match": "Chester v Telford Utd",
+      "market": "Over 1.5 @ 1.20",
+      "score": "2-2",
+      "date_time": "Sat 26 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Gainsborough v Guiseley",
+      "market": "Over 1.5 @ 1.22",
+      "score": "1-2",
+      "date_time": "Sat 26 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Leek v Quorn",
+      "market": "Over 2.5 @ 1.40",
+      "score": "1-2",
+      "date_time": "Sat 26 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Stamford v Anstey",
+      "market": "Over 2.5 @ 1.29",
+      "score": "1-1",
+      "date_time": "Sat 26 Dec \u00b7 17:00 SAST",
+      "status": "lost"
+    },
+    {
+      "match": "Plymouth P. v Taunton",
+      "market": "Over 2.5 @ 1.37",
+      "score": "1-0",
+      "date_time": "Sat 26 Dec \u00b7 17:00 SAST",
+      "status": "lost"
+    },
+    {
+      "match": "Yate v Bath",
+      "market": "Over 1.5 @ 1.21",
+      "score": "1-3",
+      "date_time": "Sat 26 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Boreham Wood v Wealdstone",
+      "market": "Over 2.5 @ 1.28",
+      "score": "2-2",
+      "date_time": "Sat 26 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Blackburn Rovers v Birmingham City",
+      "market": "Over 1.5 @ 1.23",
+      "score": "0-2",
+      "date_time": "Sat 26 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Crawley Town v Gillingham",
+      "market": "Over 1.5 @ 1.23",
+      "score": "2-2",
+      "date_time": "Sat 26 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Shrewsbury Town v Swindon Town",
+      "market": "Over 1.5 @ 1.23",
+      "score": "0-1",
+      "date_time": "Sat 26 Dec \u00b7 17:00 SAST",
+      "status": "lost"
+    },
+    {
+      "match": "Tottenham Hotspur v Bournemouth",
+      "market": "Over 1.5 @ 1.21",
+      "score": "1-0",
+      "date_time": "Sat 26 Dec \u00b7 17:00 SAST",
+      "status": "lost"
+    },
+    {
+      "match": "Yeovil v Sutton Utd",
+      "market": "Over 1.5 @ 1.23",
+      "score": "3-0",
+      "date_time": "Sat 26 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Rangers v Ards",
+      "market": "Over 1.5 @ 1.20",
+      "score": "1-2",
+      "date_time": "Sat 26 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Cove Rangers v Peterhead",
+      "market": "Over 1.5 @ 1.23",
+      "score": "1-2",
+      "date_time": "Sat 26 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Kilmarnock v Rangers",
+      "market": "Over 2.5 @ 1.36",
+      "score": "1-4",
+      "date_time": "Sat 26 Dec \u00b7 19:45 SAST",
+      "status": "won"
     }
   ],
   "winners": [
     {
-      "match": "Proxy v El Dakhleya",
-      "market": "Double chance - Away or Draw @ 1.54",
+      "match": "Western Sydney Wanderers v Newcastle Jets FC",
+      "market": "Over 2.5 @ 1.28",
+      "score": "4-2",
+      "date_time": "Sat 26 Dec \u00b7 10:40 SAST",
+      "status": "won"
+    },
+    {
+      "match": "R. LeZion U19 v H. Tel Aviv U19",
+      "market": "Over 2.5 @ 1.30",
+      "score": "1-2",
+      "date_time": "Sat 26 Dec \u00b7 12:15 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Barry Town v Penybont",
+      "market": "Over 1.5 @ 1.20",
+      "score": "0-2",
+      "date_time": "Sat 26 Dec \u00b7 14:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Club Brugge v Charleroi",
+      "market": "Home Over 1.5 @ 1.26",
       "score": "2-2",
-      "date_time": "Fri 25 Dec \u00b7 14:30 SAST",
+      "date_time": "Sat 26 Dec \u00b7 14:30 SAST",
       "status": "won"
     },
     {
-      "match": "Emirates v Dibba Hisn",
-      "market": "Over 2.5 @ 1.51",
+      "match": "Sopoti v Pogradeci",
+      "market": "BTTS \u2014 No @ 1.56",
+      "score": "0-1",
+      "date_time": "Sat 26 Dec \u00b7 14:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Al Waab v AL Duhail",
+      "market": "Over 1.5 @ 1.21",
+      "score": "1-4",
+      "date_time": "Sat 26 Dec \u00b7 15:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Llanelli Town v Swansea Uni",
+      "market": "Over 2.5 @ 1.22",
+      "score": "2-4",
+      "date_time": "Sat 26 Dec \u00b7 16:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Connah's Quay v The New Saints",
+      "market": "Over 1.5 @ 1.21",
+      "score": "1-3",
+      "date_time": "Sat 26 Dec \u00b7 16:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Luton v Bromley FC",
+      "market": "Over 2.5 @ 1.36",
+      "score": "5-0",
+      "date_time": "Sat 26 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Leicester City v Wimbledon",
+      "market": "Home Over 1.5 @ 1.28",
+      "score": "4-1",
+      "date_time": "Sat 26 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Cheltenham Town v Port Vale",
+      "market": "Over 1.5 @ 1.22",
+      "score": "1-1",
+      "date_time": "Sat 26 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Fulham v Brighton and Hove Albion",
+      "market": "Over 1.5 @ 1.22",
+      "score": "0-4",
+      "date_time": "Sat 26 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Everton v Sunderland",
+      "market": "Over 1.5 @ 1.33",
+      "score": "0-2",
+      "date_time": "Sat 26 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Chester v Telford Utd",
+      "market": "Over 1.5 @ 1.20",
       "score": "2-2",
-      "date_time": "Fri 25 Dec \u00b7 14:45 SAST",
+      "date_time": "Sat 26 Dec \u00b7 17:00 SAST",
       "status": "won"
     },
     {
-      "match": "Shabab v Mjees",
-      "market": "Match result - Home Win @ 1.23",
-      "score": "2-0",
-      "date_time": "Fri 25 Dec \u00b7 14:45 SAST",
+      "match": "Gainsborough v Guiseley",
+      "market": "Over 1.5 @ 1.22",
+      "score": "1-2",
+      "date_time": "Sat 26 Dec \u00b7 17:00 SAST",
       "status": "won"
     },
     {
-      "match": "Foolad v Gol Gohar",
-      "market": "Under 3.5 @ 1.37",
-      "score": "0-0",
-      "date_time": "Fri 25 Dec \u00b7 15:30 SAST",
+      "match": "Leek v Quorn",
+      "market": "Over 2.5 @ 1.40",
+      "score": "1-2",
+      "date_time": "Sat 26 Dec \u00b7 17:00 SAST",
       "status": "won"
     },
     {
-      "match": "Ramtha v Wehdat",
-      "market": "Over 1.5 @ 1.41",
+      "match": "Yate v Bath",
+      "market": "Over 1.5 @ 1.21",
+      "score": "1-3",
+      "date_time": "Sat 26 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Boreham Wood v Wealdstone",
+      "market": "Over 2.5 @ 1.28",
       "score": "2-2",
-      "date_time": "Fri 25 Dec \u00b7 16:00 SAST",
+      "date_time": "Sat 26 Dec \u00b7 17:00 SAST",
       "status": "won"
     },
     {
-      "match": "Djidjel v MO B\u00e9ja\u00efa",
-      "market": "Under 2.5 @ 1.45",
-      "score": "0-0",
-      "date_time": "Fri 25 Dec \u00b7 16:00 SAST",
+      "match": "Blackburn Rovers v Birmingham City",
+      "market": "Over 1.5 @ 1.23",
+      "score": "0-2",
+      "date_time": "Sat 26 Dec \u00b7 17:00 SAST",
       "status": "won"
     },
     {
-      "match": "JSM Skikda v MO Constantine",
-      "market": "Home or Draw & Under 3.5 @ 1.47",
-      "score": "2-0",
-      "date_time": "Fri 25 Dec \u00b7 16:00 SAST",
+      "match": "Crawley Town v Gillingham",
+      "market": "Over 1.5 @ 1.23",
+      "score": "2-2",
+      "date_time": "Sat 26 Dec \u00b7 17:00 SAST",
       "status": "won"
     },
     {
-      "match": "ES Mostaganem v RC Arba\u00e2",
-      "market": "Home or Draw & Under 3.5 @ 1.52",
+      "match": "Yeovil v Sutton Utd",
+      "market": "Over 1.5 @ 1.23",
       "score": "3-0",
-      "date_time": "Fri 25 Dec \u00b7 16:00 SAST",
+      "date_time": "Sat 26 Dec \u00b7 17:00 SAST",
       "status": "won"
     },
     {
-      "match": "Nasr v Fanja",
-      "market": "Under 2.5 @ 1.46",
-      "score": "0-0",
-      "date_time": "Fri 25 Dec \u00b7 17:45 SAST",
+      "match": "Rangers v Ards",
+      "market": "Over 1.5 @ 1.20",
+      "score": "1-2",
+      "date_time": "Sat 26 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Cove Rangers v Peterhead",
+      "market": "Over 1.5 @ 1.23",
+      "score": "1-2",
+      "date_time": "Sat 26 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Kilmarnock v Rangers",
+      "market": "Over 2.5 @ 1.36",
+      "score": "1-4",
+      "date_time": "Sat 26 Dec \u00b7 19:45 SAST",
       "status": "won"
     }
   ]
