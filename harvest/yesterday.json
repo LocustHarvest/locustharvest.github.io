@@ -10,6 +10,20 @@
       "status": "won"
     },
     {
+      "match": "Weston-super-Mare v Truro",
+      "market": "Over 1.5 @ 1.29",
+      "score": "2-1",
+      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Hampton & Richmond v Hemel Hempstead",
+      "market": "Under 3.5 @ 1.37",
+      "score": "5-3",
+      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
+      "status": "lost"
+    },
+    {
       "match": "Oxford City v Hereford",
       "market": "Under 3.5 @ 1.33",
       "score": "4-1",
@@ -176,6 +190,13 @@
       "match": "Merthyr v Brackley",
       "market": "Over 2.5 @ 1.50",
       "score": "1-2",
+      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Weston-super-Mare v Truro",
+      "market": "Over 1.5 @ 1.29",
+      "score": "2-1",
       "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
       "status": "won"
     },
