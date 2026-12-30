@@ -1,301 +1,105 @@
 {
-  "date": "2026-12-28",
-  "after_url": "/harvest/2026-12-28/results/",
+  "date": "2026-12-29",
+  "after_url": "/harvest/2026-12-29/results/",
   "after": [
     {
-      "match": "Merthyr v Brackley",
-      "market": "Over 2.5 @ 1.50",
-      "score": "1-2",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Weston-super-Mare v Truro",
-      "market": "Over 1.5 @ 1.29",
-      "score": "2-1",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Hampton & Richmond v Hemel Hempstead",
-      "market": "Under 3.5 @ 1.37",
-      "score": "5-3",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "Oxford City v Hereford",
-      "market": "Under 3.5 @ 1.33",
-      "score": "4-1",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "Bedford Town v King's Lynn",
-      "market": "Over 2.5 @ 1.71",
-      "score": "1-2",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Morecambe v Marine",
-      "market": "Over 2.5 @ 1.54",
-      "score": "3-3",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Spennymoor v Hebburn",
-      "market": "Over 2.5 @ 1.65",
-      "score": "1-0",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "Torquay v Salisbury",
-      "market": "Under 4.5 @ 1.20",
-      "score": "2-2",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Worcester v Halesowen",
-      "market": "Over 2.5 @ 1.73",
-      "score": "1-1",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "Chichester v Gosport",
-      "market": "Over 2.5 @ 1.31",
+      "match": "Mes Shahr-e B. v Tractor",
+      "market": "Under 3.5 @ 1.31",
       "score": "0-1",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "Uxbridge v Chertsey",
-      "market": "BTTS + Over 2.5 @ 1.67",
-      "score": "1-1",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "Cray Wanderers v AFC Whyteleafe",
-      "market": "Over 2.5 @ 1.24",
-      "score": "1-3",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
+      "date_time": "Tue 29 Dec \u00b7 14:45 SAST",
       "status": "won"
     },
     {
-      "match": "Leatherhead v Carshalton",
-      "market": "Over 2.5 @ 1.38",
-      "score": "2-1",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "won"
+      "match": "RC Arba\u00e2 v IRBSBM",
+      "market": "Under 3.5 @ 1.21",
+      "score": "3-2",
+      "date_time": "Tue 29 Dec \u00b7 15:00 SAST",
+      "status": "lost"
     },
     {
-      "match": "Three Bridges v Burgess Hill",
-      "market": "Over 2.5 @ 1.38",
+      "match": "Kiryat Shmona v H Jerusalem",
+      "market": "Under 3.5 @ 1.27",
       "score": "0-1",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
+      "date_time": "Tue 29 Dec \u00b7 19:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Forest Green v Solihull",
+      "market": "Over 2.5 @ 1.44",
+      "score": "6-0",
+      "date_time": "Tue 29 Dec \u00b7 21:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Leek v Alfreton",
+      "market": "Home Over 1.5 @ 1.66",
+      "score": "3-2",
+      "date_time": "Tue 29 Dec \u00b7 21:45 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Millwall v Portsmouth",
+      "market": "Home Over 0.5 @ 1.21",
+      "score": "4-2",
+      "date_time": "Tue 29 Dec \u00b7 21:45 SAST",
+      "status": "won"
+    },
+    {
+      "match": "West Bromwich Albion v Preston North End",
+      "market": "Match result - Home Win @ 1.36",
+      "score": "0-6",
+      "date_time": "Tue 29 Dec \u00b7 21:45 SAST",
       "status": "lost"
     },
     {
-      "match": "Carlisle v Hartlepool",
-      "market": "Over 2.5 @ 1.47",
-      "score": "1-2",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Fylde v Gateshead",
-      "market": "Over 2.5 @ 1.32",
-      "score": "2-1",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Halifax v Scunthorpe",
-      "market": "BTTS + Over 2.5 @ 1.64",
-      "score": "1-2",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Buxton v Radcliffe",
-      "market": "Over 2.5 @ 1.52",
-      "score": "2-3",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Farnham v Dorking W",
-      "market": "Over 2.5 @ 1.29",
-      "score": "0-2",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "Maidenhead Utd v Walton & H",
-      "market": "Over 2.5 @ 1.52",
-      "score": "0-2",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "Totton v Farnborough",
-      "market": "Over 2.5 @ 1.48",
-      "score": "2-0",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "Hornchurch v Boreham Wood",
-      "market": "Under 4.5 @ 1.20",
-      "score": "0-3",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Tamworth v Kidderminster",
-      "market": "Over 1.5 @ 1.20",
-      "score": "2-6",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Worthing v Aldershot",
-      "market": "Over 2.5 @ 1.38",
+      "match": "Benfica v Sporting Lisbon",
+      "market": "Over 2.5 @ 1.49",
       "score": "3-1",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Kharitiyath v Al Bidda",
-      "market": "Under 3.5 @ 1.34",
-      "score": "0-1",
-      "date_time": "Mon 28 Dec \u00b7 17:30 SAST",
-      "status": "won"
-    },
-    {
-      "match": "M Yavne v H Mahane",
-      "market": "Under 3.5 @ 1.39",
-      "score": "2-0",
-      "date_time": "Mon 28 Dec \u00b7 20:40 SAST",
+      "date_time": "Tue 29 Dec \u00b7 22:45 SAST",
       "status": "won"
     }
   ],
   "winners": [
     {
-      "match": "Merthyr v Brackley",
-      "market": "Over 2.5 @ 1.50",
-      "score": "1-2",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Weston-super-Mare v Truro",
-      "market": "Over 1.5 @ 1.29",
-      "score": "2-1",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Bedford Town v King's Lynn",
-      "market": "Over 2.5 @ 1.71",
-      "score": "1-2",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Morecambe v Marine",
-      "market": "Over 2.5 @ 1.54",
-      "score": "3-3",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Torquay v Salisbury",
-      "market": "Under 4.5 @ 1.20",
-      "score": "2-2",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Cray Wanderers v AFC Whyteleafe",
-      "market": "Over 2.5 @ 1.24",
-      "score": "1-3",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Leatherhead v Carshalton",
-      "market": "Over 2.5 @ 1.38",
-      "score": "2-1",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Carlisle v Hartlepool",
-      "market": "Over 2.5 @ 1.47",
-      "score": "1-2",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Fylde v Gateshead",
-      "market": "Over 2.5 @ 1.32",
-      "score": "2-1",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Halifax v Scunthorpe",
-      "market": "BTTS + Over 2.5 @ 1.64",
-      "score": "1-2",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Buxton v Radcliffe",
-      "market": "Over 2.5 @ 1.52",
-      "score": "2-3",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Hornchurch v Boreham Wood",
-      "market": "Under 4.5 @ 1.20",
-      "score": "0-3",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Tamworth v Kidderminster",
-      "market": "Over 1.5 @ 1.20",
-      "score": "2-6",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Worthing v Aldershot",
-      "market": "Over 2.5 @ 1.38",
-      "score": "3-1",
-      "date_time": "Mon 28 Dec \u00b7 17:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Kharitiyath v Al Bidda",
-      "market": "Under 3.5 @ 1.34",
+      "match": "Mes Shahr-e B. v Tractor",
+      "market": "Under 3.5 @ 1.31",
       "score": "0-1",
-      "date_time": "Mon 28 Dec \u00b7 17:30 SAST",
+      "date_time": "Tue 29 Dec \u00b7 14:45 SAST",
       "status": "won"
     },
     {
-      "match": "M Yavne v H Mahane",
-      "market": "Under 3.5 @ 1.39",
-      "score": "2-0",
-      "date_time": "Mon 28 Dec \u00b7 20:40 SAST",
+      "match": "Kiryat Shmona v H Jerusalem",
+      "market": "Under 3.5 @ 1.27",
+      "score": "0-1",
+      "date_time": "Tue 29 Dec \u00b7 19:30 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Forest Green v Solihull",
+      "market": "Over 2.5 @ 1.44",
+      "score": "6-0",
+      "date_time": "Tue 29 Dec \u00b7 21:00 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Leek v Alfreton",
+      "market": "Home Over 1.5 @ 1.66",
+      "score": "3-2",
+      "date_time": "Tue 29 Dec \u00b7 21:45 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Millwall v Portsmouth",
+      "market": "Home Over 0.5 @ 1.21",
+      "score": "4-2",
+      "date_time": "Tue 29 Dec \u00b7 21:45 SAST",
+      "status": "won"
+    },
+    {
+      "match": "Benfica v Sporting Lisbon",
+      "market": "Over 2.5 @ 1.49",
+      "score": "3-1",
+      "date_time": "Tue 29 Dec \u00b7 22:45 SAST",
       "status": "won"
     }
   ]
