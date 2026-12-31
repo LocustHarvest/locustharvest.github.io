@@ -1,105 +1,21 @@
 {
-  "date": "2026-12-29",
-  "after_url": "/harvest/2026-12-29/results/",
+  "date": "2026-12-30",
+  "after_url": "/harvest/2026-12-30/results/",
   "after": [
     {
-      "match": "Mes Shahr-e B. v Tractor",
-      "market": "Under 3.5 @ 1.31",
-      "score": "0-1",
-      "date_time": "Tue 29 Dec \u00b7 14:45 SAST",
-      "status": "won"
-    },
-    {
-      "match": "RC Arba\u00e2 v IRBSBM",
-      "market": "Under 3.5 @ 1.21",
-      "score": "3-2",
-      "date_time": "Tue 29 Dec \u00b7 15:00 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "Kiryat Shmona v H Jerusalem",
-      "market": "Under 3.5 @ 1.27",
-      "score": "0-1",
-      "date_time": "Tue 29 Dec \u00b7 19:30 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Forest Green v Solihull",
-      "market": "Over 2.5 @ 1.44",
-      "score": "6-0",
-      "date_time": "Tue 29 Dec \u00b7 21:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Leek v Alfreton",
-      "market": "Home Over 1.5 @ 1.66",
-      "score": "3-2",
-      "date_time": "Tue 29 Dec \u00b7 21:45 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Millwall v Portsmouth",
-      "market": "Home Over 0.5 @ 1.21",
-      "score": "4-2",
-      "date_time": "Tue 29 Dec \u00b7 21:45 SAST",
-      "status": "won"
-    },
-    {
-      "match": "West Bromwich Albion v Preston North End",
-      "market": "Match result - Home Win @ 1.36",
-      "score": "0-6",
-      "date_time": "Tue 29 Dec \u00b7 21:45 SAST",
-      "status": "lost"
-    },
-    {
-      "match": "Benfica v Sporting Lisbon",
-      "market": "Over 2.5 @ 1.49",
-      "score": "3-1",
-      "date_time": "Tue 29 Dec \u00b7 22:45 SAST",
+      "match": "Chiangrai Utd v Port",
+      "market": "Under 3.5 @ 1.32",
+      "score": "1-0",
+      "date_time": "Wed 30 Dec \u00b7 13:00 SAST",
       "status": "won"
     }
   ],
   "winners": [
     {
-      "match": "Mes Shahr-e B. v Tractor",
-      "market": "Under 3.5 @ 1.31",
-      "score": "0-1",
-      "date_time": "Tue 29 Dec \u00b7 14:45 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Kiryat Shmona v H Jerusalem",
-      "market": "Under 3.5 @ 1.27",
-      "score": "0-1",
-      "date_time": "Tue 29 Dec \u00b7 19:30 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Forest Green v Solihull",
-      "market": "Over 2.5 @ 1.44",
-      "score": "6-0",
-      "date_time": "Tue 29 Dec \u00b7 21:00 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Leek v Alfreton",
-      "market": "Home Over 1.5 @ 1.66",
-      "score": "3-2",
-      "date_time": "Tue 29 Dec \u00b7 21:45 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Millwall v Portsmouth",
-      "market": "Home Over 0.5 @ 1.21",
-      "score": "4-2",
-      "date_time": "Tue 29 Dec \u00b7 21:45 SAST",
-      "status": "won"
-    },
-    {
-      "match": "Benfica v Sporting Lisbon",
-      "market": "Over 2.5 @ 1.49",
-      "score": "3-1",
-      "date_time": "Tue 29 Dec \u00b7 22:45 SAST",
+      "match": "Chiangrai Utd v Port",
+      "market": "Under 3.5 @ 1.32",
+      "score": "1-0",
+      "date_time": "Wed 30 Dec \u00b7 13:00 SAST",
       "status": "won"
     }
   ]
