@@ -1,22 +1,6 @@
 {
-  "date": "2026-12-30",
-  "after_url": "/harvest/2026-12-30/results/",
-  "after": [
-    {
-      "match": "Chiangrai Utd v Port",
-      "market": "Under 3.5 @ 1.32",
-      "score": "1-0",
-      "date_time": "Wed 30 Dec \u00b7 13:00 SAST",
-      "status": "won"
-    }
-  ],
-  "winners": [
-    {
-      "match": "Chiangrai Utd v Port",
-      "market": "Under 3.5 @ 1.32",
-      "score": "1-0",
-      "date_time": "Wed 30 Dec \u00b7 13:00 SAST",
-      "status": "won"
-    }
-  ]
+  "date": "2026-12-31",
+  "after_url": "/harvest/2026-12-31/results/",
+  "after": [],
+  "winners": []
 }
